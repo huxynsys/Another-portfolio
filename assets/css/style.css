@@ -15,7 +15,7 @@
   --accent-ink: #04100a;
   --focus: #7cf0b0;
   --danger: #ff6b6b;
-  --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+  --mono: "JetBrains Mono", "Fira Code", ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --s1: 0.5rem;
   --s2: 1rem;
