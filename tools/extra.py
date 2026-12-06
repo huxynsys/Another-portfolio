@@ -1,5 +1,5 @@
 """Additional pages: experience, skills, certifications, services."""
-from build import page, crumbs_html, NAME, EMAIL, PHONE, PHONE_HREF, GITHUB, LINKEDIN
+from build import page, crumbs_html, NAME
 
 
 def head_block(title, lead, crumbs):
