@@ -158,3 +158,13 @@ code { font-family: var(--mono); font-size: 0.9em; background: var(--bg-alt); pa
 .rows p { margin: 0; color: var(--ink-soft); }
 .chip { font-family: var(--mono); font-size: 0.72rem; border: 1px solid var(--ink-soft); border-radius: 99px; padding: 0.1rem 0.6rem; }
 .job { margin-bottom: var(--s3); }
+.job .meta { color: var(--ink-soft); font-family: var(--mono); font-size: 0.85rem; }
+
+/* Prose and tables */
+.prose { margin-bottom: var(--s3); }
+.prose ul { padding-left: 1.2rem; }
+.prose li { margin-bottom: 0.4rem; }
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); }
+table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+caption { text-align: left; padding: var(--s1) var(--s2); color: var(--ink-soft); font-size: 0.85rem; }
+th, td { text-align: left; padding: 0.7rem var(--s2); border-top: 1px solid var(--line); vertical-align: top; }
