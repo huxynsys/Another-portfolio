@@ -8,3 +8,13 @@
   --line: #cfcabb;
   --accent: #c2410c;
   --accent-ink: #ffffff;
+  --focus: #1d4ed8;
+  --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --serif: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  --s1: 0.5rem;
+  --s2: 1rem;
+  --s3: 1.5rem;
+  --s4: 2.5rem;
+  --s5: 4.5rem;
+  --radius: 4px;
