@@ -568,3 +568,13 @@ def about():
         <li>Delivered five live Shopify and WordPress sites and three custom full-stack applications.</li>
         <li>Worked directly with clients on requirements and follow-up.</li>
       </ul>
+    </article>
+    <h2>Other training</h2>
+    <ul class="plain">
+      <li>Advanced Web Development</li>
+      <li>Graphic Design, EVS</li>
+      <li>Local and International E-Commerce, Easy Commerce</li>
+    </ul>
+    <h2>Design and marketing tools</h2>
+    <p>Adobe Photoshop, Adobe Illustrator, Canva, Meta Ads, Meta Business Suite, MS Office.</p>
+    <h2>Languages</h2>
