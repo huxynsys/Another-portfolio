@@ -698,5 +698,9 @@ def seo_files():
 
 
 if __name__ == "__main__":
-    home(); projects_index(); case_pages(); security(); webdev(); about(); contact(); notfound(); seo_files()
+    import extra
+    home(); projects_index(); case_pages(); security(); webdev(); about(); contact(); notfound()
+    extra.experience(); extra.skills(); extra.certifications(); extra.services()
+    extra.labs_index(); extra.lab_pages(); extra.resume(); extra.faq()
+    seo_files()
     print("built")
