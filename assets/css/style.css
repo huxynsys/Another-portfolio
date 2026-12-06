@@ -292,6 +292,7 @@ td { color: var(--ink-soft); }
 .checks li { position: relative; padding: 0.3rem 0 0.3rem 2.2rem; font-size: 0.95rem; }
 .checks li::before { content: "[+]"; position: absolute; left: 0; color: var(--accent); font-family: var(--mono); font-size: 0.85rem; top: 0.38rem; }
 .steps { list-style: none; counter-reset: s; padding: 0; margin-bottom: var(--s3); border-top: 1px solid var(--line); }
-.steps li { margin-bottom: var(--s1); color: var(--ink-soft); }
+.steps li { counter-increment: s; position: relative; padding: 0.85rem 0 0.85rem 3rem; border-bottom: 1px solid var(--line); color: var(--ink-soft); }
+.steps li::before { content: counter(s, decimal-leading-zero); position: absolute; left: 0; top: 0.95rem; font-family: var(--mono); font-size: 0.85rem; color: var(--accent); }
 .steps strong { color: var(--ink); }
 
