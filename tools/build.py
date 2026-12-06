@@ -59,8 +59,8 @@ def head(title, desc, path, extra_ld=None, crumbs=None):
 <title>{title}</title>
 <meta name="description" content="{desc}">
 <meta name="author" content="{NAME}">
-<meta name="theme-color" content="#f3f0e8" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#111315" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#0a0c0b">
+<meta name="color-scheme" content="dark">
 <link rel="canonical" href="{url}">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="/site.webmanifest">
