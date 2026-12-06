@@ -38,3 +38,13 @@ def head(title, desc, path, extra_ld=None, crumbs=None):
             "email": EMAIL,
             "jobTitle": "Cybersecurity student and full-stack web developer",
             "address": {"@type": "PostalAddress", "addressLocality": "Lahore", "addressCountry": "PK"},
+            "alumniOf": {"@type": "CollegeOrUniversity", "name": "Superior University"},
+            "knowsAbout": ["Penetration testing", "Network security", "Web security",
+                           "Full-stack web development", "Shopify", "WordPress"],
+            "sameAs": [GITHUB, LINKEDIN],
+        })
+    if crumbs:
+        items = [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}]
+        for i, (n, p) in enumerate(crumbs, 2):
+            items.append({"@type": "ListItem", "position": i, "name": n, "item": SITE + p})
+        ld.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items})
