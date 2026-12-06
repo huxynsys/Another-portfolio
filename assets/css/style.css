@@ -86,7 +86,7 @@ code { font-family: var(--mono); font-size: 0.9em; background: var(--bg-alt); pa
 .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0.7rem 1.4rem; border: 1px solid var(--line); border-radius: var(--radius); background: transparent; color: var(--ink); font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
 .btn:hover { color: var(--accent); border-color: var(--accent); background: transparent; }
 .btn-primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
-.btn-primary:hover { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.btn-primary:hover { background: transparent; border-color: var(--accent); color: var(--accent); }
 .btn-lg { min-height: 56px; padding-inline: 2rem; font-size: 1.1rem; }
 .link-arrow { display: inline-flex; align-items: center; min-height: 48px; font-weight: 600; }
 .link-arrow::after { content: "\2192"; margin-left: 0.4rem; transition: transform 0.15s; }
