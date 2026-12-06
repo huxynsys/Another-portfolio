@@ -140,7 +140,7 @@ def footer(path=""):
       </ul>
     </div>
   </div>
-  <div class="wrap legal"><p>&copy; 2025 {NAME}. Security work described here was done in authorised labs.</p></div>
+  <div class="wrap legal"><p>&copy; {YEAR} {NAME}. Security work described here was done in authorised labs.</p></div>
 </footer>
 <script src="/assets/js/main.js" defer></script>
 </body>
