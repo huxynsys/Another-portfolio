@@ -103,7 +103,7 @@ CERTS = [
     ("Cybersecurity Job Simulation", "Deloitte", "Completed", "security"),
     ("Cyber Security & Ethical Hacking", "Dawley Institute of Technology", "Ongoing", "security"),
     ("Software Engineering", "Dawley Institute of Technology", "Completed", "web"),
-    ("Advanced Web Development", "Course", "Completed", "web"),
+    ("Advanced Web Development", "Not specified", "Completed", "web"),
     ("Web Development", "Dawley Institute of Technology", "Ongoing", "web"),
     ("Graphic Design (Professional)", "EVS", "Completed", "other"),
     ("Local & International E-Commerce", "Easy Commerce", "Completed", "other"),
