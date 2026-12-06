@@ -68,3 +68,13 @@ code { font-family: var(--mono); font-size: 0.9em; background: var(--bg-alt); pa
 
 /* Layout */
 .wrap { width: min(100% - 2rem, var(--max)); margin-inline: auto; }
+.narrow { max-width: 46rem; }
+.section { padding-block: var(--s5); }
+.section.tight { padding-block: var(--s3) var(--s5); }
+.section.alt { background: var(--bg-alt); border-block: 1px solid var(--line); }
+.section-head { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s2); flex-wrap: wrap; margin-bottom: var(--s3); }
+.section-head h2 { margin: 0; }
+.grid { display: grid; gap: var(--s3); }
+.grid.two { grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
+.grid.three { grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+.split { display: grid; gap: var(--s4); grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); align-items: start; }
