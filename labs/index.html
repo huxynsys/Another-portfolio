@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security Lab Notes | Lal Hussain</title>
+<meta name="description" content="Cybersecurity lab write-ups: Nmap reconnaissance, Wireshark traffic analysis, Burp Suite interception, OpenVAS and ZAP scanning, Metasploit.">
+<meta name="author" content="Lal Hussain">
+<meta name="theme-color" content="#0a0c0b">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://huxyn.netlify.app/labs/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lal Hussain">
+<meta property="og:title" content="Security Lab Notes | Lal Hussain">
+<meta property="og:description" content="Cybersecurity lab write-ups: Nmap reconnaissance, Wireshark traffic analysis, Burp Suite interception, OpenVAS and ZAP scanning, Metasploit.">
+<meta property="og:url" content="https://huxyn.netlify.app/labs/">
+<meta property="og:image" content="https://huxyn.netlify.app/assets/og.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Security Lab Notes | Lal Hussain">
+<meta name="twitter:description" content="Cybersecurity lab write-ups: Nmap reconnaissance, Wireshark traffic analysis, Burp Suite interception, OpenVAS and ZAP scanning, Metasploit.">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Lal Hussain Portfolio", "url": "https://huxyn.netlify.app/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://huxyn.netlify.app/"}, {"@type": "ListItem", "position": 2, "name": "Lab notes", "item": "https://huxyn.netlify.app/labs/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="Lal Hussain, home"><span class="brand-mark" aria-hidden="true">lh</span><span>Lal Hussain</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-menu>Menu</button>
+    <nav id="nav" class="nav" aria-label="Main">
+      <ul>
+        <li><a href="/projects/">Projects</a></li><li><a href="/security/">Security</a></li><li><a href="/web-development/">Web</a></li><li><a href="/experience/">Experience</a></li><li><a href="/about/">About</a></li>
+      </ul>
+      <a class="btn btn-primary nav-cta" href="/contact/">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Lab notes</li></ol></nav></div>
+<section class="page-head wrap">
+  <h1>Lab notes</h1>
+  <p class="lead">Short write-ups of exercises I run in an isolated lab. Each note covers the steps, what I learned and how to defend against it.</p>
+</section>
+
+<section class="section tight">
+  <div class="wrap">
+    <p class="note">All targets are machines I own or practice environments built to be attacked. Do not run these commands against systems you do not have written permission to test.</p>
+    <div class="grid two"><article class="card">
+  <p class="eyebrow">Discovery &middot; Nmap</p>
+  <h2 class="card-title"><a class="stretch" href="/labs/network-recon-nmap/">Network reconnaissance with Nmap</a></h2>
+  <p>Find live hosts, open ports and running services on a lab network, from a broad sweep to targeted version checks.</p>
+</article><article class="card">
+  <p class="eyebrow">Collection &middot; Wireshark</p>
+  <h2 class="card-title"><a class="stretch" href="/labs/traffic-analysis-wireshark/">Traffic analysis with Wireshark</a></h2>
+  <p>Capture lab traffic and use display filters to separate normal chatter from the packets worth reading.</p>
+</article><article class="card">
+  <p class="eyebrow">Web testing &middot; Burp Suite</p>
+  <h2 class="card-title"><a class="stretch" href="/labs/web-interception-burp/">Web request interception with Burp Suite</a></h2>
+  <p>Put Burp between the browser and a practice app to read and change requests before they reach the server.</p>
+</article><article class="card">
+  <p class="eyebrow">Assessment &middot; OpenVAS, ZAP</p>
+  <h2 class="card-title"><a class="stretch" href="/labs/vulnerability-scanning/">Vulnerability scanning with OpenVAS and OWASP ZAP</a></h2>
+  <p>Run network and web scanners against lab targets, then check each finding by hand before trusting it.</p>
+</article><article class="card">
+  <p class="eyebrow">Exploitation &middot; Metasploit</p>
+  <h2 class="card-title"><a class="stretch" href="/labs/exploitation-metasploit/">Exploitation concepts with Metasploit</a></h2>
+  <p>Use msfconsole against a deliberately vulnerable lab machine to understand how a known flaw becomes access.</p>
+</article></div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div class="foot-col">
+      <p class="foot-title">Lal Hussain</p>
+      <p>Cybersecurity student and full-stack developer based in Lahore, Pakistan.</p>
+    </div>
+    <nav class="foot-col" aria-label="Work">
+      <p class="foot-title">Work</p>
+      <ul>
+        <li><a href="/projects/">Projects</a></li>
+        <li><a href="/security/">Security</a></li>
+        <li><a href="/labs/">Lab notes</a></li>
+        <li><a href="/web-development/">Web development</a></li>
+        <li><a href="/services/">Services</a></li>
+      </ul>
+    </nav>
+    <nav class="foot-col" aria-label="Profile">
+      <p class="foot-title">Profile</p>
+      <ul>
+        <li><a href="/experience/">Experience</a></li>
+        <li><a href="/skills/">Skills</a></li>
+        <li><a href="/certifications/">Certifications</a></li>
+        <li><a href="/resume/">Resume</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/faq/">FAQ</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="foot-col">
+      <p class="foot-title">Elsewhere</p>
+      <ul>
+        <li><a href="https://github.com/huxynsys" rel="me noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/lalhussain-sys" rel="me noopener">LinkedIn</a></li>
+        <li><a href="mailto:lalhussain7426@gmail.com">lalhussain7426@gmail.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap legal"><p>&copy; 2025 Lal Hussain. Security work described here was done in authorised labs.</p></div>
+</footer>
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>
