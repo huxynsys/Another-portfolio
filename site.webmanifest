@@ -1,0 +1,9 @@
+{
+  "name": "Lal Hussain Portfolio",
+  "short_name": "Lal Hussain",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f3f0e8",
+  "theme_color": "#f3f0e8",
+  "icons": [{ "src": "/assets/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
