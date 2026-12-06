@@ -668,3 +668,13 @@ def notfound():
     <li><a href="/">Home</a></li>
     <li><a href="/projects/">Projects</a></li>
     <li><a href="/security/">Security</a></li>
+    <li><a href="/contact/">Contact</a></li>
+  </ul>
+</section>
+"""
+    html = head(f"Page not found | {NAME}", "This page does not exist.", "/404.html").replace(
+        "<title>", '<meta name="robots" content="noindex">\n<title>', 1)
+    (ROOT / "404.html").write_text(html + header("/404.html") + body + footer(), encoding="utf-8")
+
+
+def seo_files():
