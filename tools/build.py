@@ -490,7 +490,7 @@ def security():
     <h2>Events</h2>
     <p>AWS Community events, Cloud Native Security Pakistan Hackathon and Kiro Hackathons.</p>
     <p class="note">Everything above was done on systems I own or have permission to test.</p>
-    <p><a class="btn btn-primary" href="/projects/bruteforceguard/">Read the BruteForceGuard case study</a></p>
+    <p class="actions"><a class="btn btn-primary" href="/labs/">Read the lab notes</a> <a class="link-arrow" href="/projects/bruteforceguard/">BruteForceGuard case study</a></p>
   </div>
 </section>
 """
