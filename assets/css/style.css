@@ -116,7 +116,7 @@ code { font-family: var(--mono); font-size: 0.9em; background: var(--bg-alt); pa
 
 /* Facts */
 .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: var(--s3); margin: var(--s3) 0 0; }
-.facts div { border-top: 2px solid var(--ink); padding-top: var(--s1); }
+.facts div { border-top: 1px solid var(--accent); padding-top: var(--s1); }
 .facts dt { font-family: var(--mono); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-soft); }
 .facts dd { margin: 0.25rem 0 0; font-weight: 600; }
 
