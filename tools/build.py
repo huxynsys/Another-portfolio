@@ -338,3 +338,13 @@ def case_pages():
          [
              ("The problem", "<p>Failed logins pile up in logs that nobody reads. A single noisy IP is easy to spot. Password spraying, distributed attempts and slow attacks spread across hours are not.</p>"),
              ("How it works", """<p>Collectors for Linux <code>auth.log</code>, the Windows Security log and JSON lines send events to a validated API. A detection engine checks them against six rules. Related alerts are grouped into attack sessions that open, update, auto-close and expire.</p>
+<p>Each alert gets a deterministic risk score, a behavioural source reputation from observed history, a local indicator store and a static MITRE ATT&CK mapping. If enrichment fails, detection still runs.</p>"""),
+             ("Detection rules", """<div class="table-wrap"><table>
+<caption>Default triggers, tunable per service at runtime</caption>
+<thead><tr><th scope="col">Rule</th><th scope="col">Trigger</th><th scope="col">MITRE</th><th scope="col">Severity</th></tr></thead>
+<tbody>
+<tr><td>Single account brute force</td><td>5 or more failures, same IP and user, 300 s</td><td>T1110.001</td><td>High</td></tr>
+<tr><td>Password spraying</td><td>5 or more users and 10 or more failures from one IP, 600 s</td><td>T1110.003</td><td>High</td></tr>
+<tr><td>Distributed brute force</td><td>3 or more IPs and 10 or more failures on one user, 600 s</td><td>T1110</td><td>High</td></tr>
+<tr><td>Failed then success</td><td>3 or more failures before a success, 300 s</td><td>T1110</td><td>Critical</td></tr>
+<tr><td>Credential stuffing</td><td>10 or more users and 20 or more failures from one IP, 600 s</td><td>T1110.004</td><td>High</td></tr>
