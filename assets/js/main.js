@@ -68,3 +68,6 @@
       } else {
         status.textContent = "Sending...";
       }
+    });
+  }
+})();
