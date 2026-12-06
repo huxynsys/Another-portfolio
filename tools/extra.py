@@ -325,7 +325,7 @@ def lab_pages():
     for i, l in enumerate(LABS):
         cr = [("Lab notes", "/labs/"), (l["title"], f"/labs/{l['slug']}/")]
         steps = "".join(
-            f"<li><h3>{h}</h3><p>{d}</p><pre class='cmd'><code>{c}</code></pre></li>" for h, d, c in l["steps"])
+            f"<li><h3>{h}</h3><p>{d}</p><pre class='cmd'><code>{escape(c)}</code></pre></li>" for h, d, c in l["steps"])
         learned = "".join(f"<li>{x}</li>" for x in l["learned"])
         defend = "".join(f"<li>{x}</li>" for x in l["defend"])
         prev = LABS[i - 1] if i > 0 else None
