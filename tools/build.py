@@ -148,3 +148,13 @@ def crumbs_html(items):
         else:
             out.append(f'<li><a href="{p}">{n}</a></li>')
     out.append("</ol></nav>")
+    return "".join(out)
+
+
+def write(path, html):
+    rel = path.strip("/")
+    out = ROOT / rel / "index.html" if rel else ROOT / "index.html"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(html, encoding="utf-8")
+
+
