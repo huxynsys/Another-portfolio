@@ -108,3 +108,13 @@ code { font-family: var(--mono); font-size: 0.9em; background: var(--bg-alt); pa
 .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0.7rem 1.4rem; border: 2px solid var(--ink); border-radius: var(--radius); background: transparent; color: var(--ink); font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
 .btn:hover { color: var(--ink); background: var(--bg-alt); }
 .btn-primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.btn-primary:hover { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.btn-lg { min-height: 56px; padding-inline: 2rem; font-size: 1.1rem; }
+.link-arrow { display: inline-flex; align-items: center; min-height: 48px; font-weight: 600; }
+.link-arrow::after { content: "\2192"; margin-left: 0.4rem; transition: transform 0.15s; }
+.link-arrow:hover::after { transform: translateX(4px); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3); margin-top: var(--s3); }
+
+/* Hero */
+.hero { padding-block: var(--s5); }
+.hero-grid { display: grid; gap: var(--s4); grid-template-columns: 1.4fr 1fr; align-items: center; }
