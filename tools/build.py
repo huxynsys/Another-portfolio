@@ -508,7 +508,7 @@ def webdev():
         ("Urban Threads", "Clothing e-commerce site with product management, cart, order processing and a MySQL database.", "HTML, CSS, JavaScript, PHP, MySQL"),
         ("Phone Shop", "Mobile accessories store with product management and a responsive layout.", "Custom-coded, database-backed"),
         ("Hungry Food", "Food-ordering platform with dynamic product listings.", "Custom-coded, database-backed"),
-        ("Victory Landmark", "Real-estate website with an admin panel.", "Live at victorylandmark.netlify.app"),
+        ("Victory Landmark", "Real-estate website with an admin panel.", "<a href='https://victorylandmark.netlify.app' rel='noopener'>victorylandmark.netlify.app</a>"),
     ]
     s = "".join(f"<li><div><strong>{n}</strong><span class='chip'>{k}</span></div><p>{d}</p></li>" for n, k, d in stores)
     a = "".join(f"<article class='card'><h3>{n}</h3><p>{d}</p><p class='stack'>{k}</p></article>" for n, d, k in apps)
