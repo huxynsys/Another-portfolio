@@ -98,3 +98,13 @@ def header(path):
       </ul>
       <a class="btn btn-primary nav-cta" href="/contact/"{cta_cur}>Contact</a>
     </nav>
+    <button class="theme-btn" type="button" data-theme-toggle aria-label="Switch colour theme"><span aria-hidden="true">◐</span></button>
+  </div>
+</header>
+<main id="main">
+"""
+
+
+def footer():
+    return f"""</main>
+<footer class="site-footer">
