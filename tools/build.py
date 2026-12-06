@@ -15,6 +15,7 @@ NAV = [
     ("/projects/", "Projects"),
     ("/security/", "Security"),
     ("/web-development/", "Web"),
+    ("/experience/", "Experience"),
     ("/about/", "About"),
 ]
 
