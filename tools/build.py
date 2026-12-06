@@ -548,3 +548,13 @@ def about():
     <h2>Education</h2>
     <ul class="timeline">
       <li><strong>BS Cybersecurity</strong><span>Superior University, 5th semester, in progress</span></li>
+      <li><strong>Associate Degree in Computer Science</strong><span>Superior University, CGPA 3.52</span></li>
+      <li><strong>Software Engineering and Cyber Security</strong><span>Dawley Institute of Technology</span></li>
+    </ul>
+    <h2>Experience</h2>
+    <article class="job">
+      <h3>Digital Marketing &amp; Social Media Executive</h3>
+      <p class="meta">Victory Landmark, real estate &middot; 6 months</p>
+      <ul>
+        <li>Planned and ran Meta Ads campaigns for property listings, using Meta Business Suite for targeting.</li>
+        <li>Handled daily leads and followed up on buyer inquiries.</li>
