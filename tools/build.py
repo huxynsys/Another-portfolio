@@ -368,3 +368,13 @@ def case_pages():
          [
              ("The problem", "<p>Residents rarely know whether a report was seen. Councils get duplicates and photos that say nothing about the fix.</p>"),
              ("What I built", """<ul>
+<li>A report form with photo upload, category, description and a map pin. Errors appear next to each field.</li>
+<li>A warning for similar open reports nearby. It is advisory, so the citizen can still submit.</li>
+<li>A report ID in the form <code>SI-YYYYMMDD-XXXX</code> and a history of every status change.</li>
+<li>An admin dashboard that filters by category and status together.</li>
+<li>A workflow rule: a report cannot move to In progress without a comment, or to Resolved without a comment and an &ldquo;after&rdquo; photo.</li>
+<li>A public map with coloured markers and a legend.</li>
+</ul>"""),
+             ("Security limits I documented", """<p>This is an MVP and the README says so plainly.</p>
+<ul>
+<li>The admin passcode is in the browser bundle. It hides screens and does not protect data.</li>
