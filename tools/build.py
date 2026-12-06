@@ -608,3 +608,13 @@ def contact():
         <li><a class="big-link" href="{GITHUB}" rel="me noopener">GitHub</a></li>
       </ul>
       <p class="note">Based in Lahore, Pakistan. I usually reply within two days.</p>
+    </div>
+    <form class="form" name="contact" method="POST" action="/contact/thanks/" data-netlify="true" netlify-honeypot="bot-field" novalidate data-form>
+      <input type="hidden" name="form-name" value="contact">
+      <p class="hidden"><label>Leave this empty <input name="bot-field"></label></p>
+      <div class="field">
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+        <p class="err" id="name-err" role="alert"></p>
+      </div>
+      <div class="field">
