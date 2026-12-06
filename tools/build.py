@@ -268,3 +268,13 @@ def home():
   <div class="wrap">
     <h2>Hiring for a SOC, VAPT or web role?</h2>
     <p>Send a short note. I reply by email.</p>
+    <p><a class="btn btn-primary btn-lg" href="/contact/">Contact me</a></p>
+  </div>
+</section>
+"""
+    page("/", f"{NAME} | Cybersecurity Student & Full-Stack Web Developer",
+         "Portfolio of Lal Hussain, a Lahore-based cybersecurity student and full-stack developer. VAPT labs, detection engineering, Shopify, WordPress and React projects.",
+         body)
+
+
+def projects_index():
