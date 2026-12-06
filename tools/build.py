@@ -580,6 +580,7 @@ def about():
         <li>Worked directly with clients on requirements and follow-up.</li>
       </ul>
     </article>
+    <p><a class="link-arrow" href="/experience/">Full experience</a></p>
     <h2>Other training</h2>
     <ul class="plain">
       <li>Advanced Web Development</li>
