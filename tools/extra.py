@@ -88,7 +88,7 @@ def skills():
 <section class="section alt">
   <div class="wrap">
     <h2>Where to see them used</h2>
-    <p><a href="/projects/bruteforceguard/">BruteForceGuard</a> uses Python, FastAPI, PostgreSQL, React and Docker. <a href="/projects/city-issues/">City Issues</a> uses React, TypeScript and Supabase. The <a href="/labs/">lab notes</a> cover the security tools.</p>
+    <p><a href="/projects/bruteforceguard/">BruteForceGuard</a> uses Python, FastAPI, PostgreSQL, React and Docker. <a href="/projects/city-issues/">City Issues</a> uses React, TypeScript and Supabase. The <a href="/security/">security page</a> covers the tools.</p>
   </div>
 </section>
 """
