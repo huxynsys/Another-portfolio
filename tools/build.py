@@ -468,3 +468,13 @@ def security():
   </div>
 </section>
 <section class="section">
+  <div class="wrap">
+    <h2>Training and certificates</h2>
+    <ul class="timeline">
+      <li><strong>Cybersecurity Fundamentals</strong><span>Cisco Networking Academy</span></li>
+      <li><strong>Certified Ethical Hacker (CEH) course</strong><span>Dawley Institute of Technology</span></li>
+      <li><strong>Cybersecurity Job Simulation</strong><span>Deloitte</span></li>
+      <li><strong>Cyber Security &amp; Ethical Hacking</strong><span>Dawley Institute of Technology, ongoing</span></li>
+    </ul>
+    <h2>Events</h2>
+    <p>AWS Community events, Cloud Native Security Pakistan Hackathon and Kiro Hackathons.</p>
