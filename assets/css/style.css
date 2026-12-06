@@ -97,7 +97,7 @@ code { font-family: var(--mono); font-size: 0.9em; background: var(--bg-alt); pa
 .hero { padding-block: var(--s5); }
 .hero-grid { display: grid; gap: var(--s4); grid-template-columns: 1.4fr 1fr; align-items: center; }
 .hero h1 { max-width: 16ch; }
-.terminal { background: #060807; color: #bcd0c4; border-radius: 6px; border: 1px solid var(--line); overflow: hidden; font-family: var(--mono); font-size: 0.88rem; }
+.terminal { background: #060807; color: #bcd0c4; border-radius: var(--radius); border: 1px solid var(--line); overflow: hidden; font-family: var(--mono); font-size: 0.88rem; }
 .term-bar { display: flex; align-items: center; gap: 6px; margin: 0; padding: 0.6rem 0.9rem; background: #0f1211; color: #8a968f; font-size: 0.75rem; }
 .term-bar span { width: 9px; height: 9px; border-radius: 50%; background: var(--line); }
 .terminal pre { margin: 0; padding: var(--s2) 1.1rem 1.3rem; overflow-x: auto; line-height: 1.8; }
