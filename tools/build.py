@@ -518,3 +518,13 @@ def webdev():
 </section>
 <section class="section alt">
   <div class="wrap">
+    <h2>Custom-coded applications</h2>
+    <div class="grid two">{a}</div>
+    <p>Newer work is in the <a href="/projects/">project case studies</a>.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap grid three">
+    <div><h2>Front end</h2><ul class="plain"><li>HTML5, CSS3, JavaScript, TypeScript</li><li>Responsive, mobile-first layouts</li><li>Bootstrap, Tailwind CSS</li><li>Cross-browser checks</li></ul></div>
+    <div><h2>Back end</h2><ul class="plain"><li>PHP, SQL, C++</li><li>MySQL, Supabase, Firebase</li><li>Carts, orders, admin dashboards</li></ul></div>
+    <div><h2>Workflow</h2><ul class="plain"><li>VS Code, Git, GitHub</li><li>Docker, XAMPP</li><li>Netlify, Vercel</li><li>Shopify themes, WordPress, Elementor</li></ul></div>
