@@ -188,3 +188,13 @@ PROJECTS = [
 
 
 def project_card(p):
+    return f"""<article class="card">
+  <p class="eyebrow">{p['tag']}</p>
+  <h3><a class="stretch" href="/projects/{p['slug']}/">{p['name']}</a></h3>
+  <p>{p['line']}</p>
+  <p class="stack">{p['stack']}</p>
+</article>"""
+
+
+def home():
+    cards = "".join(project_card(p) for p in PROJECTS)
