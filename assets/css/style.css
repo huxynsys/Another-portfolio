@@ -7,6 +7,10 @@
   --ink: #d9e1dc;
   --ink-soft: #8a968f;
   --line: #222926;
+  --line-strong: #34403a;
+  --dim: #5d6a63;
+  --warn: #e6c35c;
+  --accent-soft: rgb(61 220 132 / 0.12);
   --accent: #3ddc84;
   --accent-ink: #04100a;
   --focus: #7cf0b0;
