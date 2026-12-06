@@ -431,13 +431,13 @@ FAQ = [
     ("Can you test my website?",
      "I can run a basic security check on a site you own, after you give written permission. It covers headers, exposed files, outdated plugins and login protection. It is not a full penetration test."),
     ("Do you build Shopify and WordPress sites?",
-     "Yes. I have built five live stores and sites on Shopify and WordPress. See the <a href=\\"/web-development/\\">web development page</a>."),
+     "Yes. I have built five live stores and sites on Shopify and WordPress. See the <a href='/web-development/'>web development page</a>."),
     ("Where is the code for your projects?",
-     "Public code is on <a href=\\"https://github.com/huxynsys\\" rel=\\"noopener\\">GitHub</a>. Client store code belongs to the clients."),
+     "Public code is on <a href='https://github.com/huxynsys' rel='noopener'>GitHub</a>. Client store code belongs to the clients."),
     ("How fast do you reply?",
      "Usually within two days. Email is the fastest route."),
     ("Can I get a PDF of your resume?",
-     "Open the <a href=\\"/resume/\\">resume page</a> and use the print button to save it as a PDF."),
+     "Open the <a href='/resume/'>resume page</a> and use the print button to save it as a PDF."),
 ]
 
 
