@@ -218,3 +218,13 @@ def home():
 <span class="p">$</span> burpsuite --project lab01
 <span class="m">intercept: on</span>
 <span class="p">$</span> whoami
+<span class="a">student, not a threat</span></code></pre>
+    </aside>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Selected work</h2>
+      <a class="link-arrow" href="/projects/">All projects</a>
