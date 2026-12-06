@@ -588,3 +588,13 @@ def about():
     page("/about/", f"About {NAME} | Education & Experience",
          "Education, experience and training of Lal Hussain: BS Cybersecurity at Superior University, web development clients and digital marketing.",
          body, [("About", "/about/")])
+
+
+def contact():
+    body = f"""
+<div class="wrap">{crumbs_html([("Contact", "/contact/")])}</div>
+<section class="page-head wrap">
+  <h1>Contact</h1>
+  <p class="lead">Email is the quickest way. The form below sends the same message.</p>
+</section>
+<section class="section tight">
