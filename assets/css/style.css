@@ -291,7 +291,7 @@ td { color: var(--ink-soft); }
 .checks { list-style: none; padding: 0; margin: auto 0 0; }
 .checks li { position: relative; padding: 0.3rem 0 0.3rem 2.2rem; font-size: 0.95rem; }
 .checks li::before { content: "[+]"; position: absolute; left: 0; color: var(--accent); font-family: var(--mono); font-size: 0.85rem; top: 0.38rem; }
-.steps { padding-left: 1.3rem; margin-bottom: var(--s3); }
+.steps { list-style: none; counter-reset: s; padding: 0; margin-bottom: var(--s3); border-top: 1px solid var(--line); }
 .steps li { margin-bottom: var(--s1); color: var(--ink-soft); }
 .steps strong { color: var(--ink); }
 
