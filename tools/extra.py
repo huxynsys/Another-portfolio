@@ -48,7 +48,7 @@ def experience():
           <li>Reconnaissance, scanning, enumeration and traffic analysis on Kali Linux.</li>
           <li>Built BruteForceGuard, a detection platform for authentication attacks.</li>
         </ul>
-        <p><a class="link-arrow" href="/labs/">Read the lab notes</a></p>
+        <p><a class="link-arrow" href="/security/">See security skills</a></p>
       </li>
     </ol>
     <p><a class="btn btn-primary" href="/resume/">View resume</a></p>
