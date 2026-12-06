@@ -592,7 +592,7 @@ def about():
     <p>Urdu and Punjabi (native), English (intermediate).</p>
     <h2>Where I am heading</h2>
     <p>Defensive security, secure web solutions, cloud infrastructure and SaaS products.</p>
-    <p class="actions"><a class="btn btn-primary" href="/contact/">Contact me</a> <a class="link-arrow" href="/resume/">View resume</a></p>
+    <p class="actions"><a class="btn btn-primary" href="/contact/">Contact me</a> <a class="link-arrow" href="/experience/">See experience</a></p>
   </div>
 </section>
 """
