@@ -175,7 +175,9 @@ pre code { background: none; border: 0; padding: 0; font-size: inherit; color: i
 
 /* Prose and tables */
 .prose { margin-bottom: var(--s3); }
-.prose ul { padding-left: 1.2rem; }
+.prose ul, .job ul { list-style: none; padding-left: 0; }
+.prose ul li, .job ul li { position: relative; padding-left: 1.4rem; }
+.prose ul li::before, .job ul li::before { content: "-"; position: absolute; left: 0; color: var(--accent); font-family: var(--mono); }
 .prose li { margin-bottom: 0.4rem; }
 .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); }
 table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
