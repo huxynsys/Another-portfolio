@@ -168,3 +168,13 @@ code { font-family: var(--mono); font-size: 0.9em; background: var(--bg-alt); pa
 table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
 caption { text-align: left; padding: var(--s1) var(--s2); color: var(--ink-soft); font-size: 0.85rem; }
 th, td { text-align: left; padding: 0.7rem var(--s2); border-top: 1px solid var(--line); vertical-align: top; }
+th { background: var(--bg-alt); font-family: var(--mono); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; }
+
+/* CTA band */
+.cta-band { background: var(--ink); color: var(--bg); }
+.cta-band h2 { margin-top: 0; }
+.cta-band .btn-primary:hover { background: var(--bg); color: var(--ink); border-color: var(--bg); }
+
+/* Contact and forms */
+.contact-list { list-style: none; padding: 0; margin: 0 0 var(--s3); }
+.big-link { display: flex; align-items: center; min-height: 56px; font-size: 1.15rem; border-bottom: 1px solid var(--line); }
