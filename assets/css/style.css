@@ -148,3 +148,13 @@ code { font-family: var(--mono); font-size: 0.9em; background: var(--bg-alt); pa
 .tools { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--s2); grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
 .tools li { background: var(--surface); border: 1px solid var(--line); padding: var(--s2); border-radius: var(--radius); display: flex; flex-direction: column; }
 .tools span { color: var(--ink-soft); font-size: 0.95rem; }
+.timeline { list-style: none; padding: 0; margin: 0 0 var(--s3); border-left: 2px solid var(--line); }
+.timeline li { padding: 0 0 var(--s2) var(--s2); display: flex; flex-direction: column; position: relative; }
+.timeline li::before { content: ""; position: absolute; left: -6px; top: 0.55rem; width: 10px; height: 10px; background: var(--accent); border-radius: 50%; }
+.timeline span { color: var(--ink-soft); }
+.rows { list-style: none; padding: 0; margin: 0; }
+.rows li { padding: var(--s2) 0; border-bottom: 1px solid var(--line); display: grid; gap: 0.25rem; }
+.rows li > div { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1); }
+.rows p { margin: 0; color: var(--ink-soft); }
+.chip { font-family: var(--mono); font-size: 0.72rem; border: 1px solid var(--ink-soft); border-radius: 99px; padding: 0.1rem 0.6rem; }
+.job { margin-bottom: var(--s3); }
