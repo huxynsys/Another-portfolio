@@ -274,7 +274,7 @@ td { color: var(--ink-soft); }
 /* Status labels */
 .state { font-family: var(--mono); font-size: 0.75rem; padding: 0.15rem 0.5rem; border: 1px solid var(--line); border-radius: var(--radius); white-space: nowrap; }
 .state.completed { color: var(--accent); border-color: var(--accent); }
-.state.ongoing { color: #e6c35c; border-color: #e6c35c; }
+.state.ongoing { color: var(--warn); border-color: var(--warn); }
 
 /* Services */
 .card-title { margin-top: 0; font-size: 1.25rem; }
