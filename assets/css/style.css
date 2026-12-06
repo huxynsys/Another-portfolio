@@ -139,6 +139,8 @@ pre code { background: none; border: 0; padding: 0; font-size: inherit; color: i
 .card:hover .stretch::before { color: var(--accent); transform: translate(2px, -2px); }
 .card:hover .stretch { color: var(--ink); }
 .stretch::after { content: ""; position: absolute; inset: 0; }
+.stretch:focus-visible { outline: none; }
+.card:has(.stretch:focus-visible) { outline: 2px solid var(--focus); outline-offset: 3px; }
 
 /* Facts */
 .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: var(--s3); margin: var(--s3) 0 0; }
