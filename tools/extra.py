@@ -57,3 +57,40 @@ def experience():
     page("/experience/", f"Experience | {NAME}",
          "Work experience of Lal Hussain: freelance Shopify, WordPress and PHP development, and digital marketing at Victory Landmark.",
          body, cr)
+
+
+SKILLS = [
+    ("Offensive and lab work", ["Reconnaissance and footprinting", "Port scanning and service enumeration",
+                                "HTTP/HTTPS interception", "Vulnerability validation", "ARP and DNS spoofing concepts",
+                                "Wi-Fi security concepts", "Android security testing"]),
+    ("Defensive and SOC", ["Packet capture and traffic analysis", "Authentication log analysis",
+                           "Brute-force detection rules", "MITRE ATT&CK mapping", "Security awareness"]),
+    ("Security tools", ["Kali Linux", "Nmap", "Wireshark", "Burp Suite", "Metasploit", "OpenVAS", "OWASP ZAP"]),
+    ("Networking", ["TCP/IP", "IP addressing", "VPN", "OSPF"]),
+    ("Languages", ["HTML5", "CSS3", "JavaScript", "TypeScript", "PHP", "SQL", "Python", "C++"]),
+    ("Frameworks and data", ["React", "FastAPI", "Tailwind CSS", "Bootstrap", "MySQL", "PostgreSQL", "Supabase", "Firebase"]),
+    ("Platforms", ["Shopify", "WordPress", "Elementor", "Docker", "Nginx", "Netlify", "Vercel", "XAMPP"]),
+    ("Workflow", ["Git", "GitHub", "VS Code", "GitHub Copilot", "MS Office"]),
+    ("Design and marketing", ["Photoshop", "Illustrator", "Canva", "Meta Ads", "Meta Business Suite"]),
+]
+
+
+def skills():
+    cr = [("Skills", "/skills/")]
+    groups = "".join(
+        f"<section class='skill-group'><h2>{h}</h2><ul class='tags'>{''.join(f'<li>{i}</li>' for i in items)}</ul></section>"
+        for h, items in SKILLS)
+    body = head_block("Skills", "Grouped by what they are for. Tools I have only read about are not listed.", cr) + f"""
+<section class="section tight">
+  <div class="wrap skill-grid">{groups}</div>
+</section>
+<section class="section alt">
+  <div class="wrap">
+    <h2>Where to see them used</h2>
+    <p><a href="/projects/bruteforceguard/">BruteForceGuard</a> uses Python, FastAPI, PostgreSQL, React and Docker. <a href="/projects/city-issues/">City Issues</a> uses React, TypeScript and Supabase. The <a href="/labs/">lab notes</a> cover the security tools.</p>
+  </div>
+</section>
+"""
+    page("/skills/", f"Skills | {NAME}",
+         "Cybersecurity and web development skills of Lal Hussain: Nmap, Wireshark, Burp Suite, Metasploit, React, PHP, Python, Shopify and more.",
+         body, cr)

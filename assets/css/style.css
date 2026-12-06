@@ -211,3 +211,9 @@ th { background: var(--bg-alt); font-family: var(--mono); font-size: 0.78rem; te
 .log ul { padding-left: 1.1rem; color: var(--ink-soft); }
 .log li li { margin-bottom: 0.35rem; }
 .log-meta { font-family: var(--mono); font-size: 0.8rem; color: var(--accent); margin: 0; }
+
+/* Skills */
+.skill-grid { display: grid; gap: var(--s3) var(--s4); grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); }
+.skill-group h2 { margin-top: 0; font-size: 1.05rem; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.06em; }
+.tags { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.tags li { font-family: var(--mono); font-size: 0.82rem; border: 1px solid var(--line); padding: 0.3rem 0.6rem; border-radius: var(--radius); }
