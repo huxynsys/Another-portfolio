@@ -23,7 +23,9 @@
   --s4: clamp(2rem, 4vw, 2.75rem);
   --s5: clamp(3.25rem, 8vw, 5.5rem);
   --radius: 2px;
-  --max: 70rem;
+  --max: 72rem;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --t: 160ms;
 }
 
 /* Base */
