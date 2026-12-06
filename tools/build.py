@@ -128,3 +128,13 @@ def footer():
       <ul>
         <li><a href="{GITHUB}" rel="me noopener">GitHub</a></li>
         <li><a href="{LINKEDIN}" rel="me noopener">LinkedIn</a></li>
+        <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap legal"><p>&copy; 2025 {NAME}. Security work described here was done in authorised labs.</p></div>
+</footer>
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>
+"""
