@@ -28,3 +28,13 @@ def head(title, desc, path, extra_ld=None, crumbs=None):
         "@type": "WebSite",
         "name": f"{NAME} Portfolio",
         "url": SITE + "/",
+    }]
+    if path == "/":
+        ld.append({
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": NAME,
+            "url": SITE + "/",
+            "email": EMAIL,
+            "jobTitle": "Cybersecurity student and full-stack web developer",
+            "address": {"@type": "PostalAddress", "addressLocality": "Lahore", "addressCountry": "PK"},
