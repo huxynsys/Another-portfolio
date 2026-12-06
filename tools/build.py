@@ -598,3 +598,13 @@ def contact():
   <p class="lead">Email is the quickest way. The form below sends the same message.</p>
 </section>
 <section class="section tight">
+  <div class="wrap split">
+    <div>
+      <h2>Direct</h2>
+      <ul class="contact-list">
+        <li><a class="big-link" href="mailto:{EMAIL}">{EMAIL}</a></li>
+        <li><a class="big-link" href="tel:{PHONE_HREF}">{PHONE}</a></li>
+        <li><a class="big-link" href="{LINKEDIN}" rel="me noopener">LinkedIn</a></li>
+        <li><a class="big-link" href="{GITHUB}" rel="me noopener">GitHub</a></li>
+      </ul>
+      <p class="note">Based in Lahore, Pakistan. I usually reply within two days.</p>
