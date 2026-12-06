@@ -158,3 +158,13 @@ def write(path, html):
     out.write_text(html, encoding="utf-8")
 
 
+def page(path, title, desc, body, crumbs=None, extra_ld=None):
+    write(path, head(title, desc, path, extra_ld, crumbs) + header(path) + body + footer())
+
+
+PROJECTS = [
+    {
+        "slug": "bruteforceguard",
+        "name": "BruteForceGuard",
+        "tag": "Detection engineering",
+        "line": "Self-hosted brute-force detection with attack-session correlation, risk scoring and MITRE ATT&CK mapping.",
