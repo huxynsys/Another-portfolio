@@ -288,3 +288,13 @@ def projects_index():
 <section class="section tight">
   <div class="wrap grid three">{cards}</div>
 </section>
+<section class="section alt">
+  <div class="wrap">
+    <h2>Client sites</h2>
+    <p>Store and website builds are listed on the <a href="/web-development/">web development page</a>.</p>
+  </div>
+</section>
+"""
+    page("/projects/", f"Projects | {NAME}",
+         "Case studies: BruteForceGuard detection platform, City Issues civic reporting app and DNotifier Security Lens VS Code extension.",
+         body, [("Projects", "/projects/")])
