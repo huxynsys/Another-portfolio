@@ -149,7 +149,7 @@ th, td { text-align: left; padding: 0.7rem var(--s2); border-top: 1px solid var(
 th { background: var(--bg-alt); font-family: var(--mono); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; }
 
 /* CTA band */
-.cta-band { background: var(--ink); color: var(--bg); }
+.cta-band { background: var(--surface); border-block: 1px solid var(--accent); }
 .cta-band h2 { margin-top: 0; }
 .cta-band .btn-primary:hover { background: var(--bg); color: var(--ink); border-color: var(--bg); }
 
