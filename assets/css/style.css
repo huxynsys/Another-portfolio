@@ -130,7 +130,7 @@ pre code { background: none; border: 0; padding: 0; font-size: inherit; color: i
 .card { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: var(--s3); display: flex; flex-direction: column; transition: border-color var(--t) var(--ease), background var(--t) var(--ease); }
 .card::before { content: ""; position: absolute; left: -1px; right: -1px; top: -1px; height: 2px; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform 240ms var(--ease); }
 .card:hover::before, .card:focus-within::before { transform: scaleX(1); }
-.card:hover { border-color: var(--accent); }
+.card:hover, .card:focus-within { border-color: var(--line-strong); background: #141916; }
 .card h3 { margin-bottom: var(--s1); }
 .card p { color: var(--ink-soft); }
 .card .stack { margin-top: auto; padding-top: var(--s1); font-family: var(--mono); font-size: 0.8rem; }
