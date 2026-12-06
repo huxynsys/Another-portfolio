@@ -73,7 +73,7 @@ pre code { background: none; border: 0; padding: 0; font-size: inherit; color: i
 .page-head h1 { max-width: 20ch; }
 .lead { font-size: clamp(1.08rem, 1rem + 0.4vw, 1.22rem); line-height: 1.6; color: var(--ink-soft); max-width: 42rem; }
 .eyebrow { font-family: var(--mono); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 0.75rem; }
-.note { color: var(--ink-soft); font-size: 0.95rem; border-left: 3px solid var(--accent); padding-left: var(--s2); }
+.note { color: var(--ink-soft); font-size: 0.95rem; border-left: 2px solid var(--accent); background: var(--accent-soft); padding: 0.75rem var(--s2); border-radius: 0 var(--radius) var(--radius) 0; }
 .hidden { position: absolute; left: -9999px; }
 
 /* Skip link and header */
