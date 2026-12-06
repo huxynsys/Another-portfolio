@@ -58,3 +58,13 @@ img, svg { max-width: 100%; display: block; }
 h1, h2, h3 { font-family: var(--serif); line-height: 1.15; font-weight: 700; margin: 0 0 var(--s2); letter-spacing: -0.01em; }
 h1 { font-size: clamp(2.2rem, 5.5vw, 3.8rem); }
 h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); margin-top: var(--s4); }
+h3 { font-size: 1.25rem; }
+p { margin: 0 0 var(--s2); }
+a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+a:hover { color: var(--accent); }
+code { font-family: var(--mono); font-size: 0.9em; background: var(--bg-alt); padding: 0.1em 0.35em; border-radius: 3px; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--accent); color: var(--accent-ink); }
+
+/* Layout */
+.wrap { width: min(100% - 2rem, var(--max)); margin-inline: auto; }
