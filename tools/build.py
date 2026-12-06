@@ -20,6 +20,8 @@ NAV = [
 ]
 
 ROOT = Path(__file__).resolve().parent.parent
+TODAY = date.today()
+YEAR = TODAY.year
 
 
 def head(title, desc, path, extra_ld=None, crumbs=None):
