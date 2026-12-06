@@ -208,3 +208,10 @@ th { background: var(--bg-alt); font-family: var(--mono); font-size: 0.78rem; te
   .nav-cta { width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+@media print {
+  .site-header, .site-footer, .skip, .cta-band { display: none; }
+  body { background: #fff; color: #000; }
+}
