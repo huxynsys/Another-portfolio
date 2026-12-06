@@ -531,7 +531,7 @@ def webdev():
   <div class="wrap">
     <h2>Custom-coded applications</h2>
     <div class="grid two">{a}</div>
-    <p>Newer work is in the <a href="/projects/">project case studies</a>.</p>
+    <p>Newer work is in the <a href="/projects/">project case studies</a>. Need a site built? See <a href="/services/">services</a>.</p>
   </div>
 </section>
 <section class="section">
