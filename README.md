@@ -2,8 +2,13 @@
 
 Multipage static site for https://huxyn.netlify.app. Cybersecurity and web development focus.
 
+## Pages
+Home, Projects (3 case studies), Security, Lab notes (5 write-ups), Web development,
+Services, Experience, Skills, Certifications, Resume (printable), About, FAQ, Contact, 404.
+
 ## Structure
-- `tools/build.py` generates every HTML page from shared templates.
+- `tools/build.py` generates the core pages from shared templates.
+- `tools/extra.py` generates experience, skills, certifications, services, labs, resume and FAQ.
 - `assets/css/style.css`, `assets/js/main.js` hold all styling and behaviour.
 - `sitemap.xml`, `robots.txt`, JSON-LD and Open Graph tags cover SEO.
 - `_headers` sets security headers and caching on Netlify.
