@@ -173,6 +173,8 @@ th { background: var(--bg-alt); font-family: var(--mono); font-size: 0.78rem; te
 .foot-title { font-family: var(--mono); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-soft); }
 .foot ul { list-style: none; margin: 0; padding: 0; }
 .foot li a { display: inline-flex; align-items: center; min-height: 44px; }
+.foot li a[aria-current="page"] { color: var(--accent); text-decoration: none; }
+.foot li a[aria-current="page"]::before { content: "> "; }
 .legal { padding-block: var(--s3); color: var(--ink-soft); font-size: 0.88rem; }
 
 /* Responsive */
