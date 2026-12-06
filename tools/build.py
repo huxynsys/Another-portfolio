@@ -638,3 +638,13 @@ def contact():
         <p class="err" id="message-err" role="alert"></p>
       </div>
       <button class="btn btn-primary btn-lg" type="submit">Send message</button>
+      <p class="status" role="status" data-status></p>
+    </form>
+  </div>
+</section>
+"""
+    page("/contact/", f"Contact {NAME}",
+         "Contact Lal Hussain for cybersecurity internships, SOC and VAPT roles, or web development projects. Email, phone, LinkedIn and GitHub.",
+         body, [("Contact", "/contact/")])
+    thanks = """
+<section class="page-head wrap">
