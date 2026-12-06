@@ -80,6 +80,7 @@ def head(title, desc, path, extra_ld=None, crumbs=None):
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{title}">
 <meta name="twitter:description" content="{desc}">
+<meta name="twitter:image" content="{SITE}/assets/og.png">
 <link rel="stylesheet" href="/assets/css/style.css">
 {ld_s}
 </head>
