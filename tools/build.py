@@ -558,3 +558,13 @@ def about():
       <ul>
         <li>Planned and ran Meta Ads campaigns for property listings, using Meta Business Suite for targeting.</li>
         <li>Handled daily leads and followed up on buyer inquiries.</li>
+        <li>Created content and designs for sales, rentals and campaigns, and managed Facebook and Instagram.</li>
+      </ul>
+    </article>
+    <article class="job">
+      <h3>Freelance web developer</h3>
+      <p class="meta">Independent clients</p>
+      <ul>
+        <li>Delivered five live Shopify and WordPress sites and three custom full-stack applications.</li>
+        <li>Worked directly with clients on requirements and follow-up.</li>
+      </ul>
