@@ -1,0 +1,10 @@
+#!/usr/bin/env python3
+"""Static page generator. Run from the repo root: python3 tools/build.py"""
+import json
+from pathlib import Path
+
+SITE = "https://huxyn.netlify.app"
+NAME = "Lal Hussain"
+EMAIL = "lalhussain7426@gmail.com"
+PHONE_HREF = "+923170544863"
+PHONE = "0317-0544863"
