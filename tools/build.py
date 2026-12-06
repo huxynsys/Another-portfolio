@@ -168,3 +168,13 @@ PROJECTS = [
         "name": "BruteForceGuard",
         "tag": "Detection engineering",
         "line": "Self-hosted brute-force detection with attack-session correlation, risk scoring and MITRE ATT&CK mapping.",
+        "stack": "Python 3.12, FastAPI, PostgreSQL 17, React 19, TypeScript, Docker, Nginx",
+    },
+    {
+        "slug": "city-issues",
+        "name": "City Issues",
+        "tag": "Full-stack web app",
+        "line": "Citizens report potholes, garbage and leaks with a photo and map pin. Admins resolve them with evidence.",
+        "stack": "React, Vite, TypeScript, Tailwind CSS, Supabase, Leaflet, Vercel",
+    },
+    {
