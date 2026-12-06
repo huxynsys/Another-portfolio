@@ -38,3 +38,13 @@
     var status = form.querySelector("[data-status]");
     var rules = {
       name: function (v) { return v.trim() ? "" : "Enter your name."; },
+      email: function (v) {
+        return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) ? "" : "Enter an email like name@example.com.";
+      },
+      message: function (v) {
+        return v.trim().length >= 10 ? "" : "Write at least 10 characters so I can help.";
+      }
+    };
+    var check = function (field) {
+      var el = form.elements[field];
+      var msg = rules[field](el.value);
