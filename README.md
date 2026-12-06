@@ -8,7 +8,7 @@ Services, Experience, Skills, Certifications, About, Contact, 404.
 
 ## Structure
 - `tools/build.py` generates the core pages from shared templates.
-- `tools/extra.py` generates experience, skills, certifications, services, labs, resume and FAQ.
+- `tools/extra.py` generates experience, skills, certifications and services.
 - `assets/css/style.css`, `assets/js/main.js` hold all styling and behaviour.
 - `sitemap.xml`, `robots.txt`, JSON-LD and Open Graph tags cover SEO.
 - `_headers` sets security headers and caching on Netlify.
