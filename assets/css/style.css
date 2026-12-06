@@ -91,7 +91,7 @@ pre code { background: none; border: 0; padding: 0; font-size: inherit; color: i
 .nav a[aria-current="page"]:not(.btn) { border-bottom-color: var(--accent); color: var(--ink); font-weight: 600; }
 .nav a:not(.btn):hover { color: var(--ink); border-bottom-color: var(--line-strong); }
 .menu-btn { display: none; min-width: 48px; min-height: 48px; background: transparent; color: inherit; border: 1px solid var(--line); border-radius: var(--radius); font: inherit; cursor: pointer; }
-.menu-btn:hover { border-color: var(--accent); }
+.menu-btn:hover, .menu-btn[aria-expanded="true"] { border-color: var(--accent); color: var(--accent); }
 .crumbs { padding-top: var(--s2); font-size: 0.9rem; color: var(--ink-soft); }
 .crumbs ol { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0; padding: 0; }
 .crumbs li + li::before { content: "/"; margin-right: 0.4rem; color: var(--line); }
