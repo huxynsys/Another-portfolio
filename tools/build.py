@@ -629,6 +629,12 @@ def contact():
         <li><a class="big-link" href="{GITHUB}" rel="me noopener">GitHub</a></li>
       </ul>
       <p class="note">Based in Lahore, Pakistan. I usually reply within two days.</p>
+      <h2>What to include</h2>
+      <ul class="checks">
+        <li>Hiring: the role, location or remote, and start date.</li>
+        <li>Website: your platform, a rough page count and a deadline.</li>
+        <li>Security check: the domain and confirmation that you own it.</li>
+      </ul>
     </div>
     <form class="form" name="contact" method="POST" action="/contact/thanks/" data-netlify="true" netlify-honeypot="bot-field" novalidate data-form>
       <input type="hidden" name="form-name" value="contact">
