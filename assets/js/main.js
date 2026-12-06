@@ -58,3 +58,13 @@
       form.elements[f].addEventListener("input", function () {
         if (form.elements[f].getAttribute("aria-invalid")) { check(f); }
       });
+    });
+    form.addEventListener("submit", function (e) {
+      var bad = Object.keys(rules).filter(function (f) { return !check(f); });
+      if (bad.length) {
+        e.preventDefault();
+        status.textContent = "Fix " + bad.length + " field" + (bad.length > 1 ? "s" : "") + " and send again.";
+        form.elements[bad[0]].focus();
+      } else {
+        status.textContent = "Sending...";
+      }
