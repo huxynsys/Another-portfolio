@@ -14,7 +14,7 @@ Services, Experience, Skills, Certifications, Resume (printable), About, FAQ, Co
 - `_headers` sets security headers and caching on Netlify.
 
 ## Build
-    python3 tools/build.py
+    cd tools && python3 build.py
 
 Then deploy the repo root to Netlify (publish directory `.`).
 
