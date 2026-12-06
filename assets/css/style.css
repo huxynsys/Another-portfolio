@@ -161,7 +161,7 @@ th { background: var(--bg-alt); font-family: var(--mono); font-size: 0.78rem; te
 .field label { display: block; font-weight: 600; margin-bottom: 0.35rem; }
 .field input, .field select, .field textarea { width: 100%; min-height: 48px; padding: 0.7rem 0.85rem; font: inherit; color: inherit; background: var(--bg); border: 2px solid var(--line); border-radius: var(--radius); }
 .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--focus); outline: none; }
-.field [aria-invalid="true"] { border-color: #b91c1c; }
+.field [aria-invalid="true"] { border-color: var(--danger); }
 .hint { font-size: 0.88rem; color: var(--ink-soft); margin: 0.3rem 0 0; }
 .err { font-size: 0.9rem; color: #b91c1c; margin: 0.3rem 0 0; min-height: 0; }
 .status { margin-top: var(--s2); font-weight: 600; }
