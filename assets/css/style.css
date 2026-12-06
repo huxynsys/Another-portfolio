@@ -74,7 +74,7 @@ pre code { background: none; border: 0; padding: 0; font-size: inherit; color: i
 .lead { font-size: clamp(1.08rem, 1rem + 0.4vw, 1.22rem); line-height: 1.6; color: var(--ink-soft); max-width: 42rem; }
 .eyebrow { font-family: var(--mono); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 0.75rem; }
 .note { color: var(--ink-soft); font-size: 0.95rem; border-left: 2px solid var(--accent); background: var(--accent-soft); padding: 0.75rem var(--s2); border-radius: 0 var(--radius) var(--radius) 0; }
-.hidden { position: absolute; left: -9999px; }
+.hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
 
 /* Skip link and header */
 .skip { position: absolute; left: var(--s2); top: -4rem; background: var(--accent); color: var(--accent-ink); padding: 0.75rem 1rem; z-index: 100; }
