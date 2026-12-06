@@ -151,7 +151,7 @@ th { background: var(--bg-alt); font-family: var(--mono); font-size: 0.78rem; te
 /* CTA band */
 .cta-band { background: var(--surface); border-block: 1px solid var(--accent); }
 .cta-band h2 { margin-top: 0; }
-.cta-band .btn-primary:hover { background: var(--bg); color: var(--ink); border-color: var(--bg); }
+.cta-band .btn-primary:hover { background: transparent; color: var(--accent); }
 
 /* Contact and forms */
 .contact-list { list-style: none; padding: 0; margin: 0 0 var(--s3); }
