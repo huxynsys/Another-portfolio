@@ -117,7 +117,6 @@ def footer():
       <ul>
         <li><a href="/projects/">Projects</a></li>
         <li><a href="/security/">Security</a></li>
-        <li><a href="/labs/">Lab notes</a></li>
         <li><a href="/web-development/">Web development</a></li>
         <li><a href="/services/">Services</a></li>
       </ul>
