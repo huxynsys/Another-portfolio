@@ -58,3 +58,13 @@
 <li>An admin dashboard that filters by category and status together.</li>
 <li>A workflow rule: a report cannot move to In progress without a comment, or to Resolved without a comment and an &ldquo;after&rdquo; photo.</li>
 <li>A public map with coloured markers and a legend.</li>
+</ul></section><section class='prose'><h2>Security limits I documented</h2><p>This is an MVP and the README says so plainly.</p>
+<ul>
+<li>The admin passcode is in the browser bundle. It hides screens and does not protect data.</li>
+<li>Row Level Security lets anonymous users read and insert, and change only <code>status</code> and <code>updated_at</code>. Anyone who knows the API could change a status.</li>
+<li>The image bucket allows anonymous insert only, 5 MB, JPEG, PNG and WebP.</li>
+<li>The service-role key never goes in the browser or the repo.</li>
+</ul>
+<p>The planned fix is Supabase Auth with an admin role, replacing the passcode and the open update policy.</p></section><section class='prose'><h2>Structure</h2><p>Pages, components, hooks and a <code>lib</code> folder for status rules, report numbers and distance. A <code>services</code> folder is the only code that calls Supabase.</p></section><section class='prose'><h2>Roadmap</h2><p>Supabase Auth and roles, notifications, AI category suggestion, duplicate merging and analytics.</p></section></div>
+</article>
+<section class="section alt">
