@@ -201,7 +201,7 @@ td { color: var(--ink-soft); }
 .big-link:hover::after { color: var(--accent); }
 .form { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: var(--s3); }
 .field { margin-bottom: var(--s3); }
-.field label { display: block; font-weight: 600; margin-bottom: 0.35rem; }
+.field label { display: block; font-family: var(--mono); font-size: 0.85rem; font-weight: 600; margin-bottom: 0.4rem; }
 .field input, .field select, .field textarea { width: 100%; min-height: 48px; padding: 0.7rem 0.85rem; font: inherit; color: inherit; background: var(--bg); border: 2px solid var(--line); border-radius: var(--radius); }
 .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--focus); outline: none; }
 .field [aria-invalid="true"] { border-color: var(--danger); }
