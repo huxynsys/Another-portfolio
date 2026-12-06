@@ -691,9 +691,7 @@ def notfound():
 def seo_files():
     urls = ["/", "/projects/", "/projects/bruteforceguard/", "/projects/city-issues/",
             "/projects/security-lens/", "/security/", "/web-development/", "/about/", "/contact/",
-            "/experience/", "/skills/", "/certifications/", "/services/", "/labs/", "/resume/", "/faq/"]
-    import extra
-    urls += [f"/labs/{l['slug']}/" for l in extra.LABS]
+            "/experience/", "/skills/", "/certifications/", "/services/"]
     items = "\n".join(f"  <url><loc>{SITE}{u}</loc><lastmod>2025-01-15</lastmod></url>" for u in urls)
     (ROOT / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{items}\n</urlset>\n')
