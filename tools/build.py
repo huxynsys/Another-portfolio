@@ -298,3 +298,13 @@ def projects_index():
     page("/projects/", f"Projects | {NAME}",
          "Case studies: BruteForceGuard detection platform, City Issues civic reporting app and DNotifier Security Lens VS Code extension.",
          body, [("Projects", "/projects/")])
+
+
+def case(slug, title, desc, tag, intro, facts, sections, links=""):
+    sec = "".join(f"<section class='prose'><h2>{h}</h2>{b}</section>" for h, b in sections)
+    fx = "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in facts)
+    others = [p for p in PROJECTS if p["slug"] != slug]
+    nxt = "".join(project_card(p) for p in others)
+    body = f"""
+<div class="wrap">{crumbs_html([("Projects", "/projects/"), (title, f"/projects/{slug}/")])}</div>
+<article>
