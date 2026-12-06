@@ -74,7 +74,6 @@ def head(title, desc, path, extra_ld=None, crumbs=None):
 <meta name="twitter:title" content="{title}">
 <meta name="twitter:description" content="{desc}">
 <link rel="stylesheet" href="/assets/css/style.css">
-<script>try{{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script>
 {ld_s}
 </head>
 """
