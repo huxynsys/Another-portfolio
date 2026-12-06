@@ -538,3 +538,13 @@ def webdev():
 
 def about():
     body = f"""
+<div class="wrap">{crumbs_html([("About", "/about/")])}</div>
+<section class="page-head wrap">
+  <h1>About</h1>
+  <p class="lead">I am a computer science graduate moving into cybersecurity. I started with client websites and marketing, which is why I care about how a system is used as much as how it is secured.</p>
+</section>
+<section class="section tight">
+  <div class="wrap narrow">
+    <h2>Education</h2>
+    <ul class="timeline">
+      <li><strong>BS Cybersecurity</strong><span>Superior University, 5th semester, in progress</span></li>
