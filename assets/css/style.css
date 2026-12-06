@@ -102,7 +102,7 @@ code { font-family: var(--mono); font-size: 0.9em; background: var(--bg-alt); pa
 .term-bar span { width: 10px; height: 10px; border-radius: 50%; background: #3a3e43; }
 .terminal pre { margin: 0; padding: var(--s2) 1.1rem 1.3rem; overflow-x: auto; line-height: 1.8; }
 .terminal .p { color: var(--accent); }
-.terminal .m { color: #8b8e92; }
+.terminal .m { color: #6b776f; }
 .terminal .a { color: #e8f0eb; }
 
 /* Cards: one clear group per item, wide whitespace between groups */
