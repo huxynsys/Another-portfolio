@@ -3,7 +3,7 @@
   "short_name": "Lal Hussain",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#f3f0e8",
-  "theme_color": "#f3f0e8",
+  "background_color": "#0a0c0b",
+  "theme_color": "#0a0c0b",
   "icons": [{ "src": "/assets/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
 }
