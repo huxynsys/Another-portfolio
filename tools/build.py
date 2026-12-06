@@ -458,3 +458,13 @@ def security():
         <li>Information Assurance</li>
         <li>Information Security</li>
       </ul>
+    </div>
+  </div>
+</section>
+<section class="section alt">
+  <div class="wrap">
+    <h2>Toolkit</h2>
+    <ul class="tools">{t}</ul>
+  </div>
+</section>
+<section class="section">
