@@ -360,3 +360,64 @@ def lab_pages():
              l["summary"], body, cr,
              {"@context": "https://schema.org", "@type": "TechArticle", "headline": l["title"],
               "author": {"@type": "Person", "name": NAME}, "description": l["summary"]})
+
+
+def resume():
+    cr = [("Resume", "/resume/")]
+    body = f"""
+<div class="wrap">{crumbs_html(cr)}</div>
+<article class="wrap narrow resume">
+  <header class="resume-head">
+    <h1>{NAME}</h1>
+    <p class="lead">Cybersecurity student &middot; Full-stack web developer &middot; Lahore, Pakistan</p>
+    <p class="resume-contact"><a href="mailto:{EMAIL}">{EMAIL}</a> <a href="tel:{PHONE_HREF}">{PHONE}</a> <a href="{LINKEDIN}" rel="me noopener">LinkedIn</a> <a href="{GITHUB}" rel="me noopener">GitHub</a></p>
+    <p class="no-print"><button class="btn btn-primary" type="button" data-print>Print or save as PDF</button></p>
+  </header>
+  <section>
+    <h2>Summary</h2>
+    <p>BS Cybersecurity student at Superior University with an ADP in Computer Science (CGPA 3.52). Hands-on lab practice in reconnaissance, scanning, traffic analysis and web testing. Delivered five live Shopify and WordPress sites and three custom full-stack apps for clients. Seeking SOC analyst, VAPT or web development roles.</p>
+  </section>
+  <section>
+    <h2>Education</h2>
+    <dl class="rlist">
+      <dt>BS Cybersecurity</dt><dd>Superior University, 5th semester, in progress</dd>
+      <dt>ADP Computer Science</dt><dd>Superior University, CGPA 3.52</dd>
+      <dt>Software Engineering, Cyber Security</dt><dd>Dawley Institute of Technology</dd>
+    </dl>
+  </section>
+  <section>
+    <h2>Projects</h2>
+    <dl class="rlist">
+      <dt>BruteForceGuard</dt><dd>Brute-force detection platform with 6 rules, session correlation, risk scoring and MITRE ATT&amp;CK mapping. FastAPI, PostgreSQL, React, Docker. 776 automated tests.</dd>
+      <dt>City Issues</dt><dd>Civic issue reporting app with photo upload, map pins and an evidence-based admin workflow. React, TypeScript, Supabase.</dd>
+      <dt>DNotifier Security Lens</dt><dd>VS Code extension that finds leaked secrets and risky code locally, with OSV dependency checks.</dd>
+    </dl>
+  </section>
+  <section>
+    <h2>Experience</h2>
+    <dl class="rlist">
+      <dt>Freelance web developer</dt><dd>Shopify: LUSO Pakistan, Aisha Rayan, Wristaura. WordPress: Zakra, Simaya. PHP and MySQL apps: Urban Threads, Phone Shop, Hungry Food.</dd>
+      <dt>Digital Marketing &amp; Social Media Executive, Victory Landmark (6 months)</dt><dd>Meta Ads campaigns, lead handling, content design and social media management for a real-estate firm.</dd>
+    </dl>
+  </section>
+  <section>
+    <h2>Skills</h2>
+    <dl class="rlist">
+      <dt>Security</dt><dd>Kali Linux, Nmap, Wireshark, Burp Suite, Metasploit, OpenVAS, OWASP ZAP, TCP/IP, VPN, OSPF</dd>
+      <dt>Development</dt><dd>HTML, CSS, JavaScript, TypeScript, PHP, SQL, Python, C++, React, Tailwind CSS, MySQL, Supabase, Firebase</dd>
+      <dt>Platforms</dt><dd>Shopify, WordPress, Elementor, Docker, Git, GitHub, Netlify, Vercel</dd>
+    </dl>
+  </section>
+  <section>
+    <h2>Certifications</h2>
+    <p>Cisco Cybersecurity Fundamentals &middot; CEH course, Dawley Institute &middot; Deloitte Cybersecurity Job Simulation &middot; Graphic Design, EVS &middot; Local &amp; International E-Commerce</p>
+  </section>
+  <section>
+    <h2>Languages</h2>
+    <p>Urdu (native), Punjabi (native), English (intermediate)</p>
+  </section>
+</article>
+"""
+    page("/resume/", f"Resume | {NAME}",
+         "Resume of Lal Hussain: BS Cybersecurity student, ADP Computer Science, VAPT lab practice, full-stack and Shopify development experience.",
+         body, cr)
