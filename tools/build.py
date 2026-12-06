@@ -104,8 +104,8 @@ def header(path):
 """
 
 
-def footer():
-    return f"""</main>
+def footer(path=""):
+    return mark_current(f"""</main>
 <footer class="site-footer">
   <div class="wrap foot">
     <div class="foot-col">
