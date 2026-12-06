@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Static page generator. Run from the repo root: python3 tools/build.py"""
 import json
+from datetime import date
 from pathlib import Path
 
 SITE = "https://huxyn.netlify.app"
