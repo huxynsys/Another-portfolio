@@ -48,3 +48,13 @@
     var check = function (field) {
       var el = form.elements[field];
       var msg = rules[field](el.value);
+      var out = document.getElementById(field + "-err");
+      out.textContent = msg;
+      if (msg) { el.setAttribute("aria-invalid", "true"); } else { el.removeAttribute("aria-invalid"); }
+      return !msg;
+    };
+    Object.keys(rules).forEach(function (f) {
+      form.elements[f].addEventListener("blur", function () { check(f); });
+      form.elements[f].addEventListener("input", function () {
+        if (form.elements[f].getAttribute("aria-invalid")) { check(f); }
+      });
