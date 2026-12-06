@@ -248,3 +248,13 @@ def home():
         <h3><a class="stretch" href="/web-development/">Web development</a></h3>
         <p>Five live Shopify and WordPress stores and three custom-coded full-stack apps.</p>
       </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>At a glance</h2>
+    <dl class="facts">
+      <div><dt>Degree</dt><dd>ADP Computer Science, CGPA 3.52</dd></div>
+      <div><dt>Studying</dt><dd>BS Cybersecurity, Superior University</dd></div>
