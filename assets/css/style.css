@@ -107,7 +107,7 @@ pre code { background: none; border: 0; padding: 0; font-size: inherit; color: i
 .btn-lg { min-height: 56px; padding-inline: 2rem; font-size: 1.1rem; }
 .link-arrow { display: inline-flex; align-items: center; min-height: 48px; font-weight: 600; text-decoration: none; }
 .link-arrow:hover { text-decoration: underline; }
-.link-arrow::after { content: "\2192"; margin-left: 0.4rem; transition: transform 0.15s; }
+.link-arrow::after { content: "\2192"; margin-left: 0.4rem; color: var(--accent); transition: transform var(--t) var(--ease); }
 .link-arrow:hover::after { transform: translateX(4px); }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3); margin-top: var(--s3); }
 
