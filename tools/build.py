@@ -138,3 +138,13 @@ def footer():
 </body>
 </html>
 """
+
+
+def crumbs_html(items):
+    out = ['<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li>']
+    for i, (n, p) in enumerate(items):
+        if i == len(items) - 1:
+            out.append(f'<li aria-current="page">{n}</li>')
+        else:
+            out.append(f'<li><a href="{p}">{n}</a></li>')
+    out.append("</ol></nav>")
