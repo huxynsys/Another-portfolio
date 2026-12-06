@@ -398,3 +398,13 @@ def case_pages():
 <li><code>eval</code> and <code>new Function</code>.</li>
 <li>Disabled TLS certificate verification in common forms.</li>
 <li>MD5 and SHA-1 hashing calls.</li>
+</ul>
+<p>Findings show in the Problems panel with severity, rule ID, location and a fix suggestion.</p>"""),
+             ("Privacy by design", """<div class="table-wrap"><table>
+<caption>Where each kind of data goes</caption>
+<thead><tr><th scope="col">Data</th><th scope="col">Handling</th></tr></thead>
+<tbody>
+<tr><td>File contents</td><td>Read locally. Never sent.</td></tr>
+<tr><td>Detected secret values</td><td>Not kept. Findings are generic.</td></tr>
+<tr><td>File paths</td><td>Local only. Left out of the triage summary.</td></tr>
+<tr><td>OSV lookups</td><td>Package, ecosystem and exact version, after you allow it.</td></tr>
