@@ -421,3 +421,41 @@ def resume():
     page("/resume/", f"Resume | {NAME}",
          "Resume of Lal Hussain: BS Cybersecurity student, ADP Computer Science, VAPT lab practice, full-stack and Shopify development experience.",
          body, cr)
+
+
+FAQ = [
+    ("Are you available for internships or jobs?",
+     "Yes. I am looking for SOC analyst, VAPT and web development internships or junior roles, on-site in Lahore or remote."),
+    ("Is the security work on this site legal?",
+     "Yes. Every exercise ran on machines I own or on practice targets built to be attacked. I do not test systems without written permission."),
+    ("Can you test my website?",
+     "I can run a basic security check on a site you own, after you give written permission. It covers headers, exposed files, outdated plugins and login protection. It is not a full penetration test."),
+    ("Do you build Shopify and WordPress sites?",
+     "Yes. I have built five live stores and sites on Shopify and WordPress. See the <a href=\\"/web-development/\\">web development page</a>."),
+    ("Where is the code for your projects?",
+     "Public code is on <a href=\\"https://github.com/huxynsys\\" rel=\\"noopener\\">GitHub</a>. Client store code belongs to the clients."),
+    ("How fast do you reply?",
+     "Usually within two days. Email is the fastest route."),
+    ("Can I get a PDF of your resume?",
+     "Open the <a href=\\"/resume/\\">resume page</a> and use the print button to save it as a PDF."),
+]
+
+
+def faq():
+    cr = [("FAQ", "/faq/")]
+    items = "".join(f"<details class='qa'><summary>{q}</summary><p>{a}</p></details>" for q, a in FAQ)
+    import re
+    ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub("<[^>]+>", "", a)}}
+        for q, a in FAQ]}
+    body = head_block("FAQ", "Answers to what people usually ask before getting in touch.", cr) + f"""
+<section class="section tight">
+  <div class="wrap narrow">
+    {items}
+    <p class="note">Question not here? <a href="/contact/">Ask me directly</a>.</p>
+  </div>
+</section>
+"""
+    page("/faq/", f"FAQ | {NAME}",
+         "Frequently asked questions about hiring Lal Hussain for cybersecurity internships, website security checks and Shopify or WordPress projects.",
+         body, cr, ld)
