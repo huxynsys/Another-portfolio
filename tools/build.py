@@ -78,3 +78,13 @@ def head(title, desc, path, extra_ld=None, crumbs=None):
 {ld_s}
 </head>
 """
+
+
+def header(path):
+    links = []
+    for href, label in NAV:
+        cur = ' aria-current="page"' if path.startswith(href) else ""
+        links.append(f'<li><a href="{href}"{cur}>{label}</a></li>')
+    cta_cur = ' aria-current="page"' if path == "/contact/" else ""
+    return f"""<body>
+<a class="skip" href="#main">Skip to content</a>
