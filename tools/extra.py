@@ -172,7 +172,7 @@ def services():
       <li><strong>Brief.</strong> You tell me what you need. I reply with questions and a scope.</li>
       <li><strong>Build.</strong> I share progress on a preview link so you can comment early.</li>
       <li><strong>Check.</strong> I test on phone and desktop and run the security basics.</li>
-      <li><strong>Handover.</strong> You get access, a short guide and a week of fixes.</li>
+      <li><strong>Handover.</strong> You get full access and a short guide to running the site.</li>
     </ol>
     <p><a class="btn btn-primary btn-lg" href="/contact/">Start a project</a></p>
   </div>
