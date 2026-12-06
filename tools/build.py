@@ -678,3 +678,13 @@ def notfound():
 
 
 def seo_files():
+    urls = ["/", "/projects/", "/projects/bruteforceguard/", "/projects/city-issues/",
+            "/projects/security-lens/", "/security/", "/web-development/", "/about/", "/contact/"]
+    items = "\n".join(f"  <url><loc>{SITE}{u}</loc><lastmod>2025-01-15</lastmod></url>" for u in urls)
+    (ROOT / "sitemap.xml").write_text(
+        f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{items}\n</urlset>\n')
+    (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /contact/thanks/\n\nSitemap: {SITE}/sitemap.xml\n")
+
+
+if __name__ == "__main__":
+    home(); projects_index(); case_pages(); security(); webdev(); about(); contact(); notfound(); seo_files()
