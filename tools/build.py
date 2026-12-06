@@ -448,3 +448,13 @@ def security():
     </div>
     <div>
       <h2>Networking</h2>
+      <ul class="plain">
+        <li>TCP/IP and IP addressing</li>
+        <li>VPN</li>
+        <li>OSPF</li>
+      </ul>
+      <h2>Coursework</h2>
+      <ul class="plain">
+        <li>Information Assurance</li>
+        <li>Information Security</li>
+      </ul>
