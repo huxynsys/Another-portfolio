@@ -295,3 +295,67 @@ LABS = [
                    "Monitor for unexpected outbound connections from servers."],
     },
 ]
+
+
+def lab_card(l):
+    return f"""<article class="card">
+  <p class="eyebrow">{l['tactic']} &middot; {l['tool']}</p>
+  <h2 class="card-title"><a class="stretch" href="/labs/{l['slug']}/">{l['title']}</a></h2>
+  <p>{l['summary']}</p>
+</article>"""
+
+
+def labs_index():
+    cr = [("Lab notes", "/labs/")]
+    body = head_block("Lab notes", "Short write-ups of exercises I run in an isolated lab. Each note covers the steps, what I learned and how to defend against it.", cr) + f"""
+<section class="section tight">
+  <div class="wrap">
+    <p class="note">All targets are machines I own or practice environments built to be attacked. Do not run these commands against systems you do not have written permission to test.</p>
+    <div class="grid two">{''.join(lab_card(l) for l in LABS)}</div>
+  </div>
+</section>
+"""
+    page("/labs/", f"Security Lab Notes | {NAME}",
+         "Cybersecurity lab write-ups: Nmap reconnaissance, Wireshark traffic analysis, Burp Suite interception, OpenVAS and ZAP scanning, Metasploit.",
+         body, cr)
+
+
+def lab_pages():
+    for i, l in enumerate(LABS):
+        cr = [("Lab notes", "/labs/"), (l["title"], f"/labs/{l['slug']}/")]
+        steps = "".join(
+            f"<li><h3>{h}</h3><p>{d}</p><pre class='cmd'><code>{c}</code></pre></li>" for h, d, c in l["steps"])
+        learned = "".join(f"<li>{x}</li>" for x in l["learned"])
+        defend = "".join(f"<li>{x}</li>" for x in l["defend"])
+        prev = LABS[i - 1] if i > 0 else None
+        nxt = LABS[i + 1] if i < len(LABS) - 1 else None
+        pager = '<nav class="pager" aria-label="Lab notes">'
+        pager += f'<a href="/labs/{prev["slug"]}/"><span>Previous</span>{prev["title"]}</a>' if prev else "<span></span>"
+        pager += f'<a class="next" href="/labs/{nxt["slug"]}/"><span>Next</span>{nxt["title"]}</a>' if nxt else "<span></span>"
+        pager += "</nav>"
+        body = f"""
+<div class="wrap">{crumbs_html(cr)}</div>
+<article>
+<header class="page-head wrap">
+  <p class="eyebrow">{l['tactic']} &middot; {l['tool']}</p>
+  <h1>{l['title']}</h1>
+  <p class="lead">{l['summary']}</p>
+</header>
+<div class="wrap narrow">
+  <section class="prose">
+    <h2>Steps</h2>
+    <ol class="lab-steps">{steps}</ol>
+  </section>
+  <div class="grid two">
+    <section class="panel"><h2>What I learned</h2><ul>{learned}</ul></section>
+    <section class="panel"><h2>How to defend</h2><ul>{defend}</ul></section>
+  </div>
+  <p class="note">Run only against machines you own or are authorised to test.</p>
+  {pager}
+</div>
+</article>
+"""
+        page(f"/labs/{l['slug']}/", f"{l['title']} | Lab notes | {NAME}",
+             l["summary"], body, cr,
+             {"@context": "https://schema.org", "@type": "TechArticle", "headline": l["title"],
+              "author": {"@type": "Person", "name": NAME}, "description": l["summary"]})

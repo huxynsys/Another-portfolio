@@ -231,3 +231,22 @@ th { background: var(--bg-alt); font-family: var(--mono); font-size: 0.78rem; te
 .steps { padding-left: 1.3rem; margin-bottom: var(--s3); }
 .steps li { margin-bottom: var(--s1); color: var(--ink-soft); }
 .steps strong { color: var(--ink); }
+
+/* Lab notes */
+.lab-steps { list-style: none; counter-reset: step; padding: 0; }
+.lab-steps > li { counter-increment: step; position: relative; padding-left: 2.8rem; margin-bottom: var(--s3); }
+.lab-steps > li::before { content: counter(step, decimal-leading-zero); position: absolute; left: 0; top: 0.1rem; font-family: var(--mono); color: var(--accent); font-size: 0.9rem; }
+.lab-steps h3 { margin-bottom: 0.3rem; font-size: 1.05rem; }
+.lab-steps p { color: var(--ink-soft); margin-bottom: var(--s1); }
+.cmd { margin: 0; padding: 0.8rem 1rem; background: #060807; border: 1px solid var(--line); border-left: 2px solid var(--accent); overflow-x: auto; font-size: 0.88rem; }
+.cmd code { background: none; padding: 0; color: #bcd0c4; }
+.panel { border: 1px solid var(--line); padding: var(--s3); border-radius: var(--radius); }
+.panel h2 { margin-top: 0; font-size: 1.1rem; }
+.panel ul { padding-left: 1.1rem; margin: 0; color: var(--ink-soft); }
+.panel li { margin-bottom: 0.4rem; }
+.pager { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s2); margin: var(--s4) 0; }
+.pager a { display: flex; flex-direction: column; justify-content: center; min-height: 72px; padding: var(--s2); border: 1px solid var(--line); text-decoration: none; border-radius: var(--radius); }
+.pager a:hover { border-color: var(--accent); color: var(--ink); }
+.pager a span { font-family: var(--mono); font-size: 0.75rem; color: var(--accent); text-transform: uppercase; }
+.pager .next { text-align: right; }
+@media (max-width: 40rem) { .pager { grid-template-columns: 1fr; } .pager .next { text-align: left; } }
