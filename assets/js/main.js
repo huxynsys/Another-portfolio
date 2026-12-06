@@ -56,4 +56,10 @@
       }
     });
   }
+
+  // Resume print button
+  var printBtn = document.querySelector("[data-print]");
+  if (printBtn) {
+    printBtn.addEventListener("click", function () { window.print(); });
+  }
 })();
