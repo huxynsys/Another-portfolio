@@ -438,3 +438,13 @@ def security():
       <h2>What I practise</h2>
       <ul class="plain">
         <li>Network reconnaissance and footprinting</li>
+        <li>Port scanning and service enumeration</li>
+        <li>Packet capture and traffic analysis</li>
+        <li>HTTP and HTTPS request interception</li>
+        <li>ARP and DNS spoofing concepts</li>
+        <li>Wi-Fi and Android security testing</li>
+        <li>Vulnerability validation</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Networking</h2>
