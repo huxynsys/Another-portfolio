@@ -8,6 +8,7 @@
     var close = function () {
       nav.classList.remove("open");
       menuBtn.setAttribute("aria-expanded", "false");
+      menuBtn.textContent = "Menu";
     };
     menuBtn.addEventListener("click", function () {
       var open = nav.classList.toggle("open");
