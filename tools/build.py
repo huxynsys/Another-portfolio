@@ -208,3 +208,13 @@ def home():
       <p class="actions">
         <a class="btn btn-primary btn-lg" href="/projects/">See my projects</a>
         <a class="link-arrow" href="/contact/">Or get in touch</a>
+      </p>
+    </div>
+    <aside class="terminal" aria-label="Terminal sample">
+      <p class="term-bar"><span></span><span></span><span></span> lab-01 &middot; kali</p>
+<pre><code><span class="p">$</span> nmap -sV -p- 10.10.10.0/24
+<span class="m">Discovered open port 22/tcp</span>
+<span class="m">Discovered open port 80/tcp</span>
+<span class="p">$</span> burpsuite --project lab01
+<span class="m">intercept: on</span>
+<span class="p">$</span> whoami
