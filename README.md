@@ -18,3 +18,5 @@ Then deploy the repo root to Netlify (publish directory `.`).
 - Hick's law: four nav links and one call to action per page.
 - Fitts's law: 48px minimum targets, large primary buttons, full-card links.
 - Proximity: related items grouped in cards, wider gaps between groups.
+- Nielsen heuristics: current-page marker, form status, plain wording, theme toggle and skip link,
+  consistent components, inline validation, recognisable breadcrumbs, a helpful 404 page.
