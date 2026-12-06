@@ -658,3 +658,13 @@ def contact():
     write("/contact/thanks/", out + header("/contact/thanks/") + thanks + footer())
 
 
+def notfound():
+    body = """
+<section class="page-head wrap">
+  <p class="eyebrow">Error 404</p>
+  <h1>That page does not exist</h1>
+  <p class="lead">The link may be old or mistyped. Pick a page below.</p>
+  <ul class="plain">
+    <li><a href="/">Home</a></li>
+    <li><a href="/projects/">Projects</a></li>
+    <li><a href="/security/">Security</a></li>
