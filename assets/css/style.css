@@ -101,7 +101,7 @@ code { font-family: var(--mono); font-size: 0.9em; background: var(--bg-alt); pa
 .term-bar { display: flex; align-items: center; gap: 6px; margin: 0; padding: 0.6rem 0.9rem; background: #1b1e21; color: #8b8e92; font-size: 0.75rem; }
 .term-bar span { width: 10px; height: 10px; border-radius: 50%; background: #3a3e43; }
 .terminal pre { margin: 0; padding: var(--s2) 1.1rem 1.3rem; overflow-x: auto; line-height: 1.8; }
-.terminal .p { color: #f08a4b; }
+.terminal .p { color: var(--accent); }
 .terminal .m { color: #8b8e92; }
 .terminal .a { color: #9bd17a; }
 
