@@ -206,7 +206,7 @@ td { color: var(--ink-soft); }
 .field input:hover, .field select:hover, .field textarea:hover { border-color: var(--dim); }
 .field textarea { resize: vertical; min-height: 9rem; }
 .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); outline: none; }
-.field [aria-invalid="true"] { border-color: var(--danger); }
+.field [aria-invalid="true"] { border-color: var(--danger); box-shadow: 0 0 0 3px rgb(255 107 107 / 0.12); }
 .hint { font-size: 0.88rem; color: var(--ink-soft); margin: 0.3rem 0 0; }
 .err { font-size: 0.9rem; color: var(--danger); margin: 0.3rem 0 0; min-height: 0; }
 .status { margin-top: var(--s2); font-weight: 600; }
