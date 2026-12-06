@@ -278,3 +278,13 @@ def home():
 
 
 def projects_index():
+    cards = "".join(project_card(p) for p in PROJECTS)
+    body = f"""
+<div class="wrap">{crumbs_html([("Projects", "/projects/")])}</div>
+<section class="page-head wrap">
+  <h1>Projects</h1>
+  <p class="lead">Three case studies. Each page covers the problem, what I built, and what I would fix next.</p>
+</section>
+<section class="section tight">
+  <div class="wrap grid three">{cards}</div>
+</section>
