@@ -60,6 +60,7 @@ pre code { background: none; border: 0; padding: 0; font-size: inherit; color: i
 .section { padding-block: var(--s5); }
 .section.tight { padding-block: var(--s3) var(--s5); }
 .section.alt { background: var(--bg-alt); border-block: 1px solid var(--line); }
+.section + .section.alt, .section.alt + .section { border-top-color: var(--line); }
 .section-head { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s2); flex-wrap: wrap; margin-bottom: var(--s3); }
 .section-head h2 { margin: 0; }
 .grid { display: grid; gap: var(--s3); }
