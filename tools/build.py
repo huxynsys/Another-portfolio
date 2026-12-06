@@ -488,3 +488,13 @@ def security():
          body, [("Security", "/security/")])
 
 
+def webdev():
+    stores = [
+        ("LUSO Pakistan", "Shopify", "Fashion store. Homepage, product pages, collections and mobile-friendly navigation."),
+        ("Aisha Rayan", "Shopify", "Clothing store. Products, collections, store content and navigation."),
+        ("Wristaura", "Shopify", "Built from scratch. Content and settings configured, then handed to the client."),
+        ("Zakra", "WordPress", "Responsive site built with Elementor, laid out to the brand."),
+        ("Simaya", "WordPress", "Responsive business and e-commerce site with Elementor and configured plugins."),
+    ]
+    apps = [
+        ("Urban Threads", "Clothing e-commerce site with product management, cart, order processing and a MySQL database.", "HTML, CSS, JavaScript, PHP, MySQL"),
