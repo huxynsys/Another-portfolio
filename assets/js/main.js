@@ -12,6 +12,7 @@
     menuBtn.addEventListener("click", function () {
       var open = nav.classList.toggle("open");
       menuBtn.setAttribute("aria-expanded", String(open));
+      menuBtn.textContent = open ? "Close" : "Menu";
     });
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && nav.classList.contains("open")) { close(); menuBtn.focus(); }
