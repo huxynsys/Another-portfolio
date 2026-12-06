@@ -378,3 +378,13 @@ def case_pages():
              ("Security limits I documented", """<p>This is an MVP and the README says so plainly.</p>
 <ul>
 <li>The admin passcode is in the browser bundle. It hides screens and does not protect data.</li>
+<li>Row Level Security lets anonymous users read and insert, and change only <code>status</code> and <code>updated_at</code>. Anyone who knows the API could change a status.</li>
+<li>The image bucket allows anonymous insert only, 5 MB, JPEG, PNG and WebP.</li>
+<li>The service-role key never goes in the browser or the repo.</li>
+</ul>
+<p>The planned fix is Supabase Auth with an admin role, replacing the passcode and the open update policy.</p>"""),
+             ("Structure", "<p>Pages, components, hooks and a <code>lib</code> folder for status rules, report numbers and distance. A <code>services</code> folder is the only code that calls Supabase.</p>"),
+             ("Roadmap", "<p>Supabase Auth and roles, notifications, AI category suggestion, duplicate merging and analytics.</p>"),
+         ])
+    case("security-lens", "DNotifier Security Lens",
+         "DNotifier Security Lens is a VS Code extension that scans workspaces locally for leaked credentials and risky code, with optional OSV lookups and AI triage.",
