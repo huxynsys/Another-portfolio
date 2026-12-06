@@ -68,3 +68,13 @@
 <li>Every sensitive action goes to a queryable audit log.</li>
 <li>Threshold changes use an admin-only, versioned endpoint with optimistic locking.</li>
 <li>Production mode rejects wildcard CORS and legacy schema bootstrap.</li>
+</ul></section><section class='prose'><h2>Stack and deployment</h2><p>FastAPI, SQLAlchemy 2, Alembic and PostgreSQL 17 on the backend. React 19, TypeScript, Vite, Tailwind CSS 4 and Recharts on the frontend. Docker Compose runs the production stack behind an Nginx reverse proxy that is the only published port.</p></section><section class='prose'><h2>Next</h2><p>Notifications and more collectors. Detection rules stay documented as YAML in the repository.</p></section></div>
+</article>
+<section class="section alt">
+  <div class="wrap">
+    <h2>More projects</h2>
+    <div class="grid two"><article class="card">
+  <p class="eyebrow">Full-stack web app</p>
+  <h3><a class="stretch" href="/projects/city-issues/">City Issues</a></h3>
+  <p>Citizens report potholes, garbage and leaks with a photo and map pin. Admins resolve them with evidence.</p>
+  <p class="stack">React, Vite, TypeScript, Tailwind CSS, Supabase, Leaflet, Vercel</p>
