@@ -191,7 +191,7 @@ td { color: var(--ink-soft); }
 
 /* CTA band */
 .cta-band { background: var(--surface); border-block: 1px solid var(--line); position: relative; }
-.cta-band::before { content: ""; position: absolute; top: -1px; left: 0; width: min(12rem, 30%); height: 1px; background: var(--accent); }
+.cta-band::before { content: ""; position: absolute; top: -1px; left: max(1rem, (100% - var(--max)) / 2); width: 4rem; height: 1px; background: var(--accent); }
 .cta-band p { color: var(--ink-soft); }
 .cta-band h2 { margin-top: 0; }
 .cta-band .btn-primary:hover { background: transparent; color: var(--accent); }
