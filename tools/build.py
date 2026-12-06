@@ -328,3 +328,13 @@ def case(slug, title, desc, tag, intro, facts, sections, links=""):
          {"@context": "https://schema.org", "@type": "CreativeWork", "name": title,
           "author": {"@type": "Person", "name": NAME}, "description": desc})
 
+
+def case_pages():
+    case("bruteforceguard", "BruteForceGuard",
+         "BruteForceGuard is a self-hosted authentication threat detection platform with six detection rules, session correlation, RBAC and MITRE ATT&CK mapping.",
+         "Detection engineering",
+         "Authentication threat detection and brute-force monitoring. It ingests SSH, RDP and web login events, detects credential abuse, and shows analysts the result.",
+         [("Version", "0.5.0, phases 1 to 9"), ("Tests", "564 backend, 212 frontend"), ("Rules", "6 detectors"), ("Hosting", "Self-hosted, no external threat feed")],
+         [
+             ("The problem", "<p>Failed logins pile up in logs that nobody reads. A single noisy IP is easy to spot. Password spraying, distributed attempts and slow attacks spread across hours are not.</p>"),
+             ("How it works", """<p>Collectors for Linux <code>auth.log</code>, the Windows Security log and JSON lines send events to a validated API. A detection engine checks them against six rules. Related alerts are grouped into attack sessions that open, update, auto-close and expire.</p>
