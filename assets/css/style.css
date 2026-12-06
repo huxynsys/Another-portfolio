@@ -187,6 +187,13 @@ th { background: var(--bg-alt); font-family: var(--mono); font-size: 0.78rem; te
   .nav a:not(.btn) { width: 100%; }
   .nav-cta { width: 100%; }
 }
+@media (max-width: 30rem) {
+  .foot { grid-template-columns: 1fr; }
+  .section { padding-block: var(--s4); }
+  .actions { gap: var(--s2); }
+  .actions .btn { width: 100%; }
+  th, td { padding: 0.6rem 0.75rem; }
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { transition: none !important; }
