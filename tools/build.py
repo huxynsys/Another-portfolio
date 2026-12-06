@@ -508,3 +508,13 @@ def webdev():
 <div class="wrap">{crumbs_html([("Web development", "/web-development/")])}</div>
 <section class="page-head wrap">
   <h1>Web development</h1>
+  <p class="lead">Client stores on Shopify and WordPress, and custom apps in PHP, MySQL, React and TypeScript.</p>
+</section>
+<section class="section tight">
+  <div class="wrap">
+    <h2>Live stores and sites</h2>
+    <ul class="rows">{s}</ul>
+  </div>
+</section>
+<section class="section alt">
+  <div class="wrap">
