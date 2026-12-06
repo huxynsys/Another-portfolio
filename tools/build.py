@@ -18,3 +18,13 @@ NAV = [
     ("/about/", "About"),
 ]
 
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def head(title, desc, path, extra_ld=None, crumbs=None):
+    url = SITE + path
+    ld = [{
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": f"{NAME} Portfolio",
+        "url": SITE + "/",
