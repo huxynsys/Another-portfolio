@@ -28,3 +28,13 @@
       menuBtn.setAttribute("aria-expanded", String(open));
     });
     document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { close(); menuBtn.focus(); }
+    });
+  }
+
+  // Contact form: validate before sending, explain errors in plain words
+  var form = document.querySelector("[data-form]");
+  if (form) {
+    var status = form.querySelector("[data-status]");
+    var rules = {
+      name: function (v) { return v.trim() ? "" : "Enter your name."; },
