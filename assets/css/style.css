@@ -242,7 +242,7 @@ th { background: var(--bg-alt); font-family: var(--mono); font-size: 0.78rem; te
 .lab-steps h3 { margin-bottom: 0.3rem; font-size: 1.05rem; }
 .lab-steps p { color: var(--ink-soft); margin-bottom: var(--s1); }
 .cmd { margin: 0; padding: 0.8rem 1rem; background: #060807; border: 1px solid var(--line); border-left: 2px solid var(--accent); overflow-x: auto; font-size: 0.88rem; }
-.cmd code { background: none; padding: 0; color: #bcd0c4; }
+.cmd code { background: none; padding: 0; color: #bcd0c4; white-space: pre-wrap; overflow-wrap: anywhere; }
 .panel { border: 1px solid var(--line); padding: var(--s3); border-radius: var(--radius); }
 .panel h2 { margin-top: 0; font-size: 1.1rem; }
 .panel ul { padding-left: 1.1rem; margin: 0; color: var(--ink-soft); }
