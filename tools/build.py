@@ -228,3 +228,13 @@ def home():
     <div class="section-head">
       <h2>Selected work</h2>
       <a class="link-arrow" href="/projects/">All projects</a>
+    </div>
+    <div class="grid three">{cards}</div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap split">
+    <div>
+      <h2>Two tracks, one habit</h2>
+      <p>I read every feature twice: once as the person who has to build it, once as the person who wants to break it.</p>
