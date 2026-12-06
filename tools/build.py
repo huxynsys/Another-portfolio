@@ -348,3 +348,13 @@ def case_pages():
 <tr><td>Distributed brute force</td><td>3 or more IPs and 10 or more failures on one user, 600 s</td><td>T1110</td><td>High</td></tr>
 <tr><td>Failed then success</td><td>3 or more failures before a success, 300 s</td><td>T1110</td><td>Critical</td></tr>
 <tr><td>Credential stuffing</td><td>10 or more users and 20 or more failures from one IP, 600 s</td><td>T1110.004</td><td>High</td></tr>
+<tr><td>Low and slow</td><td>10 or more failures over 3600 s across 5 or more intervals</td><td>T1110</td><td>Medium</td></tr>
+</tbody></table></div>"""),
+             ("Security of the tool itself", """<ul>
+<li>Roles: admin and analyst, with salted PBKDF2 password hashes.</li>
+<li>Session tokens are stored only as SHA-256 hashes and revoked on logout, password change, role change and deactivation.</li>
+<li>Every sensitive action goes to a queryable audit log.</li>
+<li>Threshold changes use an admin-only, versioned endpoint with optimistic locking.</li>
+<li>Production mode rejects wildcard CORS and legacy schema bootstrap.</li>
+</ul>"""),
+             ("Stack and deployment", "<p>FastAPI, SQLAlchemy 2, Alembic and PostgreSQL 17 on the backend. React 19, TypeScript, Vite, Tailwind CSS 4 and Recharts on the frontend. Docker Compose runs the production stack behind an Nginx reverse proxy that is the only published port.</p>"),
