@@ -8,3 +8,13 @@ NAME = "Lal Hussain"
 EMAIL = "lalhussain7426@gmail.com"
 PHONE_HREF = "+923170544863"
 PHONE = "0317-0544863"
+GITHUB = "https://github.com/huxynsys"
+LINKEDIN = "https://www.linkedin.com/in/lalhussain-sys"
+
+NAV = [
+    ("/projects/", "Projects"),
+    ("/security/", "Security"),
+    ("/web-development/", "Web"),
+    ("/about/", "About"),
+]
+
