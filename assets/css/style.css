@@ -128,3 +128,13 @@ code { font-family: var(--mono); font-size: 0.9em; background: var(--bg-alt); pa
 .terminal .a { color: #9bd17a; }
 
 /* Cards: one clear group per item, wide whitespace between groups */
+.card { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: var(--s3); display: flex; flex-direction: column; transition: border-color 0.15s, transform 0.15s; }
+.card:hover { border-color: var(--ink); transform: translateY(-2px); }
+.card h3 { margin-bottom: var(--s1); }
+.card p { color: var(--ink-soft); }
+.card .stack { margin-top: auto; padding-top: var(--s1); font-family: var(--mono); font-size: 0.8rem; }
+.stretch { text-decoration: none; }
+.stretch::after { content: ""; position: absolute; inset: 0; }
+
+/* Facts */
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: var(--s3); margin: var(--s3) 0 0; }
