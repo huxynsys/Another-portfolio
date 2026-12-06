@@ -258,3 +258,13 @@ def home():
     <dl class="facts">
       <div><dt>Degree</dt><dd>ADP Computer Science, CGPA 3.52</dd></div>
       <div><dt>Studying</dt><dd>BS Cybersecurity, Superior University</dd></div>
+      <div><dt>Client sites</dt><dd>5 stores, 3 custom apps</dd></div>
+      <div><dt>Languages</dt><dd>Urdu, Punjabi, English</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section cta-band">
+  <div class="wrap">
+    <h2>Hiring for a SOC, VAPT or web role?</h2>
+    <p>Send a short note. I reply by email.</p>
