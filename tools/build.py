@@ -198,3 +198,13 @@ def project_card(p):
 
 def home():
     cards = "".join(project_card(p) for p in PROJECTS)
+    body = f"""
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Lahore, Pakistan &middot; BS Cybersecurity, 5th semester</p>
+      <h1>I build web apps and test them the way an attacker would.</h1>
+      <p class="lead">I am {NAME}. I ship full-stack and e-commerce sites for clients, and I practise penetration testing, traffic analysis and detection engineering in authorised labs.</p>
+      <p class="actions">
+        <a class="btn btn-primary btn-lg" href="/projects/">See my projects</a>
+        <a class="link-arrow" href="/contact/">Or get in touch</a>
