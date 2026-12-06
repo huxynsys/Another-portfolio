@@ -358,3 +358,13 @@ def case_pages():
 <li>Production mode rejects wildcard CORS and legacy schema bootstrap.</li>
 </ul>"""),
              ("Stack and deployment", "<p>FastAPI, SQLAlchemy 2, Alembic and PostgreSQL 17 on the backend. React 19, TypeScript, Vite, Tailwind CSS 4 and Recharts on the frontend. Docker Compose runs the production stack behind an Nginx reverse proxy that is the only published port.</p>"),
+             ("Next", "<p>Notifications and more collectors. Detection rules stay documented as YAML in the repository.</p>"),
+         ])
+    case("city-issues", "City Issues",
+         "City Issues is a React and Supabase app where citizens report neighbourhood problems with a photo and map pin and admins resolve them with evidence.",
+         "Full-stack web app",
+         "Report it. Track it. Fix it. Citizens file potholes, garbage and water leaks. Administrators filter, prioritise and update reports in one dashboard.",
+         [("Stack", "React, Vite, TypeScript"), ("Backend", "Supabase Postgres and Storage"), ("Maps", "Leaflet and OpenStreetMap"), ("Deploy", "Vercel")],
+         [
+             ("The problem", "<p>Residents rarely know whether a report was seen. Councils get duplicates and photos that say nothing about the fix.</p>"),
+             ("What I built", """<ul>
