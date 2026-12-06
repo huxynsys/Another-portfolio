@@ -308,3 +308,13 @@ def case(slug, title, desc, tag, intro, facts, sections, links=""):
     body = f"""
 <div class="wrap">{crumbs_html([("Projects", "/projects/"), (title, f"/projects/{slug}/")])}</div>
 <article>
+<header class="page-head wrap">
+  <p class="eyebrow">{tag}</p>
+  <h1>{title}</h1>
+  <p class="lead">{intro}</p>
+  <dl class="facts">{fx}</dl>
+</header>
+<div class="wrap narrow">{sec}{links}</div>
+</article>
+<section class="section alt">
+  <div class="wrap">
