@@ -94,3 +94,51 @@ def skills():
     page("/skills/", f"Skills | {NAME}",
          "Cybersecurity and web development skills of Lal Hussain: Nmap, Wireshark, Burp Suite, Metasploit, React, PHP, Python, Shopify and more.",
          body, cr)
+
+
+CERTS = [
+    ("Cybersecurity Fundamentals", "Cisco Networking Academy", "Completed", "security"),
+    ("Certified Ethical Hacker (CEH) course", "Dawley Institute of Technology", "Completed", "security"),
+    ("Cybersecurity Job Simulation", "Deloitte", "Completed", "security"),
+    ("Cyber Security & Ethical Hacking", "Dawley Institute of Technology", "Ongoing", "security"),
+    ("Software Engineering", "Dawley Institute of Technology", "Completed", "web"),
+    ("Advanced Web Development", "Course", "Completed", "web"),
+    ("Web Development", "Dawley Institute of Technology", "Ongoing", "web"),
+    ("Graphic Design (Professional)", "EVS", "Completed", "other"),
+    ("Local & International E-Commerce", "Easy Commerce", "Completed", "other"),
+]
+
+EVENTS = [
+    ("AWS Community events", "Participant"),
+    ("Cloud Native Security Pakistan Hackathon", "Participant"),
+    ("Kiro Hackathons", "Participant"),
+]
+
+
+def certifications():
+    cr = [("Certifications", "/certifications/")]
+    def table(kind):
+        rows = "".join(f"<tr><td>{n}</td><td>{p}</td><td><span class='state {s.lower()}'>{s}</span></td></tr>"
+                       for n, p, s, k in CERTS if k == kind)
+        return f"""<div class="table-wrap"><table>
+<thead><tr><th scope="col">Course</th><th scope="col">Provider</th><th scope="col">Status</th></tr></thead>
+<tbody>{rows}</tbody></table></div>"""
+    ev = "".join(f"<li><strong>{n}</strong><span>{r}</span></li>" for n, r in EVENTS)
+    body = head_block("Certifications", "Courses, training and events. Certificates are available on request.", cr) + f"""
+<section class="section tight">
+  <div class="wrap narrow">
+    <h2>Security</h2>
+    {table("security")}
+    <h2>Development</h2>
+    {table("web")}
+    <h2>Design and business</h2>
+    {table("other")}
+    <h2>Hackathons and events</h2>
+    <ul class="timeline">{ev}</ul>
+    <p><a class="btn btn-primary" href="/contact/">Request a certificate copy</a></p>
+  </div>
+</section>
+"""
+    page("/certifications/", f"Certifications & Training | {NAME}",
+         "Cisco Cybersecurity Fundamentals, CEH course, Deloitte Cybersecurity Job Simulation, web development and hackathons attended by Lal Hussain.",
+         body, cr)
