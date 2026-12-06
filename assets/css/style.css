@@ -147,7 +147,7 @@ pre code { background: none; border: 0; padding: 0; font-size: inherit; color: i
 .facts div { border-top: 1px solid var(--line-strong); padding-top: 0.75rem; position: relative; }
 .facts div::before { content: ""; position: absolute; top: -1px; left: 0; width: 2rem; height: 1px; background: var(--accent); }
 .facts dt { font-family: var(--mono); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-soft); }
-.facts dd { margin: 0.25rem 0 0; font-weight: 600; }
+.facts dd { margin: 0.35rem 0 0; font-weight: 600; line-height: 1.45; }
 
 /* Lists */
 .plain { padding-left: 1.1rem; margin: 0 0 var(--s3); }
