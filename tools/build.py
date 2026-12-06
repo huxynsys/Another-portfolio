@@ -145,7 +145,16 @@ def footer(path=""):
 <script src="/assets/js/main.js" defer></script>
 </body>
 </html>
-"""
+""", path)
+
+
+def mark_current(html, path):
+    """Mark the footer link for the current page so users see where they are."""
+    if not path or path == "/":
+        return html
+    foot = html.index('<footer')
+    target = f'<li><a href="{path}">'
+    return html[:foot] + html[foot:].replace(target, f'<li><a href="{path}" aria-current="page">', 1)
 
 
 def crumbs_html(items):
