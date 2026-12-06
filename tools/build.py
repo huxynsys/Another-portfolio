@@ -262,19 +262,7 @@ def home():
 
 <section class="section">
   <div class="wrap">
-    <div class="section-head">
-      <h2>Lab notes</h2>
-      <a class="link-arrow" href="/labs/">All lab notes</a>
-    </div>
-    <ul class="rows">
-      <li><div><a href="/labs/network-recon-nmap/"><strong>Network reconnaissance with Nmap</strong></a><span class="chip">Discovery</span></div><p>From a ping sweep to version detection.</p></li>
-      <li><div><a href="/labs/traffic-analysis-wireshark/"><strong>Traffic analysis with Wireshark</strong></a><span class="chip">Collection</span></div><p>Display filters that find logins and scans.</p></li>
-      <li><div><a href="/labs/web-interception-burp/"><strong>Web request interception with Burp Suite</strong></a><span class="chip">Web testing</span></div><p>Reading and changing requests before the server sees them.</p></li>
-    </ul>
-  </div>
-</section>
-
-<section class="section alt">
+    <h2>At a glance</h2><section class="section alt">
   <div class="wrap">
     <h2>At a glance</h2>
     <dl class="facts">
