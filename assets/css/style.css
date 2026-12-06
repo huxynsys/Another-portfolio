@@ -20,8 +20,8 @@
   --s1: 0.5rem;
   --s2: 1rem;
   --s3: 1.5rem;
-  --s4: 2.5rem;
-  --s5: 4.5rem;
+  --s4: clamp(2rem, 4vw, 2.75rem);
+  --s5: clamp(3.25rem, 8vw, 5.5rem);
   --radius: 2px;
   --max: 70rem;
 }
