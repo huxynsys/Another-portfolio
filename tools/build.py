@@ -176,7 +176,7 @@ def write(path, html):
 
 
 def page(path, title, desc, body, crumbs=None, extra_ld=None):
-    write(path, head(title, desc, path, extra_ld, crumbs) + header(path) + body + footer())
+    write(path, head(title, desc, path, extra_ld, crumbs) + header(path) + body + footer(path))
 
 
 PROJECTS = [
