@@ -1,48 +1,25 @@
 /* Design tokens */
 :root {
-  --bg: #f3f0e8;
-  --bg-alt: #e9e5d9;
-  --surface: #fbf9f4;
-  --ink: #15171a;
-  --ink-soft: #484b50;
-  --line: #cfcabb;
-  --accent: #c2410c;
-  --accent-ink: #ffffff;
-  --focus: #1d4ed8;
+  color-scheme: dark;
+  --bg: #0a0c0b;
+  --bg-alt: #0f1211;
+  --surface: #121614;
+  --ink: #d9e1dc;
+  --ink-soft: #8a968f;
+  --line: #222926;
+  --accent: #3ddc84;
+  --accent-ink: #04100a;
+  --focus: #7cf0b0;
+  --danger: #ff6b6b;
   --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --serif: Georgia, "Iowan Old Style", "Times New Roman", serif;
   --s1: 0.5rem;
   --s2: 1rem;
   --s3: 1.5rem;
   --s4: 2.5rem;
   --s5: 4.5rem;
-  --radius: 4px;
+  --radius: 2px;
   --max: 70rem;
-}
-:root[data-theme="dark"] {
-  --bg: #111315;
-  --bg-alt: #181b1e;
-  --surface: #1c1f23;
-  --ink: #ece9e1;
-  --ink-soft: #a8a69f;
-  --line: #31353a;
-  --accent: #f08a4b;
-  --accent-ink: #111315;
-  --focus: #8ab4ff;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #111315;
-    --bg-alt: #181b1e;
-    --surface: #1c1f23;
-    --ink: #ece9e1;
-    --ink-soft: #a8a69f;
-    --line: #31353a;
-    --accent: #f08a4b;
-    --accent-ink: #111315;
-    --focus: #8ab4ff;
-  }
 }
 
 /* Base */
