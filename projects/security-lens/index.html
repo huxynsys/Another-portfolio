@@ -48,3 +48,13 @@
 <header class="page-head wrap">
   <p class="eyebrow">Developer tooling</p>
   <h1>DNotifier Security Lens</h1>
+  <p class="lead">Find security issues earlier without uploading source code. A hackathon MVP that checks a workspace locally and sends a limited summary only when you ask.</p>
+  <dl class="facts"><div><dt>Type</dt><dd>VS Code extension</dd></div><div><dt>Platforms</dt><dd>Windows, macOS, Linux</dd></div><div><dt>Requires</dt><dd>VS Code 1.85, Node 18</dd></div><div><dt>Status</dt><dd>Hackathon MVP</dd></div></dl>
+</header>
+<div class="wrap narrow"><section class='prose'><h2>What it checks</h2><ul>
+<li>Private-key material, AWS access-key IDs, GitHub and Slack tokens.</li>
+<li>Credential-like values assigned directly in source.</li>
+<li><code>eval</code> and <code>new Function</code>.</li>
+<li>Disabled TLS certificate verification in common forms.</li>
+<li>MD5 and SHA-1 hashing calls.</li>
+</ul>
