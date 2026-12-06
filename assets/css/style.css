@@ -63,8 +63,8 @@ pre code { background: none; border: 0; padding: 0; font-size: inherit; color: i
 .section + .section.alt, .section.alt + .section { border-top-color: var(--line); }
 .section-head { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s2); flex-wrap: wrap; margin-bottom: var(--s3); }
 .section-head h2 { margin: 0; }
-.section h2::before, .page-head + .section h2::before { content: "// "; color: var(--dim); font-weight: 400; }
-.card h2::before, .panel h2::before, .skill-group h2::before, .cta-band h2::before { content: none; }
+.section h2::before, .prose h2::before { content: "// "; color: var(--dim); font-weight: 400; }
+.card h2::before, .log h2::before, .skill-group h2::before, .cta-band h2::before { content: none; }
 .grid { display: grid; gap: var(--s3); }
 .grid.two { grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
 .grid.three { grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
