@@ -318,3 +318,13 @@ def case(slug, title, desc, tag, intro, facts, sections, links=""):
 </article>
 <section class="section alt">
   <div class="wrap">
+    <h2>More projects</h2>
+    <div class="grid two">{nxt}</div>
+  </div>
+</section>
+"""
+    page(f"/projects/{slug}/", f"{title} | {NAME}", desc, body,
+         [("Projects", "/projects/"), (title, f"/projects/{slug}/")],
+         {"@context": "https://schema.org", "@type": "CreativeWork", "name": title,
+          "author": {"@type": "Person", "name": NAME}, "description": desc})
+
