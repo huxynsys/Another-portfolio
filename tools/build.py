@@ -242,7 +242,8 @@ def home():
 <span class="p">$</span> burpsuite --project lab01
 <span class="m">intercept: on</span>
 <span class="p">$</span> whoami
-<span class="a">student, not a threat</span></code></pre>
+<span class="a">student, not a threat</span>
+<span class="p">$</span> <span class="cursor" aria-hidden="true"></span></code></pre>
     </aside>
   </div>
 </section>
