@@ -15,7 +15,7 @@ def head_block(title, lead, crumbs):
 
 def experience():
     cr = [("Experience", "/experience/")]
-    body = head_block("Experience", "Paid work so far: client websites and a marketing role in real estate. Security work is listed under labs and projects.", cr) + """
+    body = head_block("Experience", "Paid work so far: client websites and a marketing role in real estate. Security work is listed under projects.", cr) + """
 <section class="section tight">
   <div class="wrap narrow">
     <ol class="log">
