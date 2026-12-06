@@ -88,3 +88,13 @@ def header(path):
     cta_cur = ' aria-current="page"' if path == "/contact/" else ""
     return f"""<body>
 <a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="{NAME}, home"><span class="brand-mark" aria-hidden="true">lh</span><span>{NAME}</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-menu>Menu</button>
+    <nav id="nav" class="nav" aria-label="Main">
+      <ul>
+        {''.join(links)}
+      </ul>
+      <a class="btn btn-primary nav-cta" href="/contact/"{cta_cur}>Contact</a>
+    </nav>
