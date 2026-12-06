@@ -169,7 +169,7 @@ pre code { background: none; border: 0; padding: 0; font-size: inherit; color: i
 .rows li:hover { background: var(--bg-alt); }
 .rows li > div { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1); }
 .rows p { margin: 0; color: var(--ink-soft); }
-.chip { font-family: var(--mono); font-size: 0.72rem; border: 1px solid var(--ink-soft); border-radius: 99px; padding: 0.1rem 0.6rem; }
+.chip { font-family: var(--mono); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); border: 1px solid var(--line-strong); border-radius: var(--radius); padding: 0.1rem 0.5rem; }
 .job { margin-bottom: var(--s3); }
 .job .meta { color: var(--ink-soft); font-family: var(--mono); font-size: 0.85rem; }
 
