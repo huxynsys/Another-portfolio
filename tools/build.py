@@ -112,13 +112,25 @@ def footer():
       <p class="foot-title">{NAME}</p>
       <p>Cybersecurity student and full-stack developer based in Lahore, Pakistan.</p>
     </div>
-    <nav class="foot-col" aria-label="Footer">
-      <p class="foot-title">Pages</p>
+    <nav class="foot-col" aria-label="Work">
+      <p class="foot-title">Work</p>
       <ul>
         <li><a href="/projects/">Projects</a></li>
         <li><a href="/security/">Security</a></li>
+        <li><a href="/labs/">Lab notes</a></li>
         <li><a href="/web-development/">Web development</a></li>
+        <li><a href="/services/">Services</a></li>
+      </ul>
+    </nav>
+    <nav class="foot-col" aria-label="Profile">
+      <p class="foot-title">Profile</p>
+      <ul>
+        <li><a href="/experience/">Experience</a></li>
+        <li><a href="/skills/">Skills</a></li>
+        <li><a href="/certifications/">Certifications</a></li>
+        <li><a href="/resume/">Resume</a></li>
         <li><a href="/about/">About</a></li>
+        <li><a href="/faq/">FAQ</a></li>
         <li><a href="/contact/">Contact</a></li>
       </ul>
     </nav>
