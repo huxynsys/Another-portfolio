@@ -688,3 +688,4 @@ def seo_files():
 
 if __name__ == "__main__":
     home(); projects_index(); case_pages(); security(); webdev(); about(); contact(); notfound(); seo_files()
+    print("built")
