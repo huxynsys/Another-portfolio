@@ -48,3 +48,13 @@ def head(title, desc, path, extra_ld=None, crumbs=None):
         for i, (n, p) in enumerate(crumbs, 2):
             items.append({"@type": "ListItem", "position": i, "name": n, "item": SITE + p})
         ld.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items})
+    if extra_ld:
+        ld.append(extra_ld)
+    ld_s = "\n".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in ld)
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{desc}">
