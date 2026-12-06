@@ -628,3 +628,13 @@ def contact():
         <select id="topic" name="topic">
           <option>Job or internship</option>
           <option>Website project</option>
+          <option>Security question</option>
+          <option>Something else</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" required minlength="10"></textarea>
+        <p class="err" id="message-err" role="alert"></p>
+      </div>
+      <button class="btn btn-primary btn-lg" type="submit">Send message</button>
