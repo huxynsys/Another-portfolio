@@ -35,7 +35,9 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font: 1.0625rem/1.65 var(--sans);
+  font: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem)/1.7 var(--sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 img, svg { max-width: 100%; display: block; }
 h1, h2, h3 { font-family: var(--mono); line-height: 1.2; font-weight: 700; margin: 0 0 var(--s2); letter-spacing: -0.01em; }
