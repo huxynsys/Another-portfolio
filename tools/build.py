@@ -178,3 +178,13 @@ PROJECTS = [
         "stack": "React, Vite, TypeScript, Tailwind CSS, Supabase, Leaflet, Vercel",
     },
     {
+        "slug": "security-lens",
+        "name": "DNotifier Security Lens",
+        "tag": "Developer tooling",
+        "line": "A VS Code extension that scans a workspace locally for leaked secrets and risky code, then optionally triages with AI.",
+        "stack": "TypeScript, VS Code API, OSV API, DNotifier",
+    },
+]
+
+
+def project_card(p):
