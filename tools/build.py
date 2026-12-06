@@ -418,3 +418,13 @@ def case_pages():
 def security():
     tools = [
         ("Kali Linux", "Daily driver for lab exercises."),
+        ("Nmap", "Discovery, port scanning, service enumeration."),
+        ("Wireshark", "Packet capture and traffic analysis."),
+        ("Burp Suite", "Intercept and inspect HTTP and HTTPS requests."),
+        ("Metasploit", "Exploitation concepts in authorised labs."),
+        ("OpenVAS", "Vulnerability scanning."),
+        ("OWASP ZAP", "Web application scanning."),
+    ]
+    t = "".join(f"<li><strong>{a}</strong><span>{b}</span></li>" for a, b in tools)
+    body = f"""
+<div class="wrap">{crumbs_html([("Security", "/security/")])}</div>
