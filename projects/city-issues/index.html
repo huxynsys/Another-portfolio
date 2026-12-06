@@ -48,3 +48,13 @@
 <header class="page-head wrap">
   <p class="eyebrow">Full-stack web app</p>
   <h1>City Issues</h1>
+  <p class="lead">Report it. Track it. Fix it. Citizens file potholes, garbage and water leaks. Administrators filter, prioritise and update reports in one dashboard.</p>
+  <dl class="facts"><div><dt>Stack</dt><dd>React, Vite, TypeScript</dd></div><div><dt>Backend</dt><dd>Supabase Postgres and Storage</dd></div><div><dt>Maps</dt><dd>Leaflet and OpenStreetMap</dd></div><div><dt>Deploy</dt><dd>Vercel</dd></div></dl>
+</header>
+<div class="wrap narrow"><section class='prose'><h2>The problem</h2><p>Residents rarely know whether a report was seen. Councils get duplicates and photos that say nothing about the fix.</p></section><section class='prose'><h2>What I built</h2><ul>
+<li>A report form with photo upload, category, description and a map pin. Errors appear next to each field.</li>
+<li>A warning for similar open reports nearby. It is advisory, so the citizen can still submit.</li>
+<li>A report ID in the form <code>SI-YYYYMMDD-XXXX</code> and a history of every status change.</li>
+<li>An admin dashboard that filters by category and status together.</li>
+<li>A workflow rule: a report cannot move to In progress without a comment, or to Resolved without a comment and an &ldquo;after&rdquo; photo.</li>
+<li>A public map with coloured markers and a legend.</li>
