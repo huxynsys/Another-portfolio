@@ -269,7 +269,8 @@ td { color: var(--ink-soft); }
 .skill-grid { display: grid; gap: var(--s3) var(--s4); grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); }
 .skill-group h2 { margin-top: 0; font-size: 1.05rem; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.06em; }
 .tags { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
-.tags li { font-family: var(--mono); font-size: 0.82rem; border: 1px solid var(--line); padding: 0.3rem 0.6rem; border-radius: var(--radius); }
+.tags li { font-family: var(--mono); font-size: 0.8rem; background: var(--surface); border: 1px solid var(--line); padding: 0.3rem 0.6rem; border-radius: var(--radius); transition: border-color var(--t) var(--ease), color var(--t) var(--ease); }
+.tags li:hover { border-color: var(--accent); color: var(--accent); }
 
 /* Status labels */
 .state { font-family: var(--mono); font-size: 0.75rem; padding: 0.15rem 0.5rem; border: 1px solid var(--line); border-radius: var(--radius); white-space: nowrap; }
