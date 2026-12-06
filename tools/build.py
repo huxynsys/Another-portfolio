@@ -408,3 +408,13 @@ def case_pages():
 <tr><td>Detected secret values</td><td>Not kept. Findings are generic.</td></tr>
 <tr><td>File paths</td><td>Local only. Left out of the triage summary.</td></tr>
 <tr><td>OSV lookups</td><td>Package, ecosystem and exact version, after you allow it.</td></tr>
+<tr><td>AI triage</td><td>Counts and at most 40 finding records, after you confirm.</td></tr>
+<tr><td>App credentials</td><td>VS Code SecretStorage.</td></tr>
+</tbody></table></div>"""),
+             ("Limits", """<p>The rules are pattern-based, so they produce false positives and miss issues that need data-flow analysis. The scan skips files over 1 MiB and stops at 5,000 files. A clean scan does not prove a project is secure, and AI output is advisory.</p>"""),
+         ])
+
+
+def security():
+    tools = [
+        ("Kali Linux", "Daily driver for lab exercises."),
