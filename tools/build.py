@@ -388,3 +388,13 @@ def case_pages():
          ])
     case("security-lens", "DNotifier Security Lens",
          "DNotifier Security Lens is a VS Code extension that scans workspaces locally for leaked credentials and risky code, with optional OSV lookups and AI triage.",
+         "Developer tooling",
+         "Find security issues earlier without uploading source code. A hackathon MVP that checks a workspace locally and sends a limited summary only when you ask.",
+         [("Type", "VS Code extension"), ("Platforms", "Windows, macOS, Linux"), ("Requires", "VS Code 1.85, Node 18"), ("Status", "Hackathon MVP")],
+         [
+             ("What it checks", """<ul>
+<li>Private-key material, AWS access-key IDs, GitHub and Slack tokens.</li>
+<li>Credential-like values assigned directly in source.</li>
+<li><code>eval</code> and <code>new Function</code>.</li>
+<li>Disabled TLS certificate verification in common forms.</li>
+<li>MD5 and SHA-1 hashing calls.</li>
