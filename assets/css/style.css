@@ -38,3 +38,13 @@
     --surface: #1c1f23;
     --ink: #ece9e1;
     --ink-soft: #a8a69f;
+    --line: #31353a;
+    --accent: #f08a4b;
+    --accent-ink: #111315;
+    --focus: #8ab4ff;
+  }
+}
+
+/* Base */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
