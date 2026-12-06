@@ -51,7 +51,7 @@ def experience():
         <p><a class="link-arrow" href="/security/">See security skills</a></p>
       </li>
     </ol>
-    <p><a class="btn btn-primary" href="/resume/">View resume</a></p>
+    <p><a class="btn btn-primary" href="/contact/">Get in touch</a></p>
   </div>
 </section>
 """
