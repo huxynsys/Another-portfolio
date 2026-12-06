@@ -249,7 +249,7 @@ td { color: var(--ink-soft); }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  * { transition: none !important; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
 }
 @media print {
   .site-header, .site-footer, .skip, .cta-band { display: none; }
