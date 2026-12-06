@@ -428,3 +428,13 @@ def security():
     t = "".join(f"<li><strong>{a}</strong><span>{b}</span></li>" for a, b in tools)
     body = f"""
 <div class="wrap">{crumbs_html([("Security", "/security/")])}</div>
+<section class="page-head wrap">
+  <h1>Security</h1>
+  <p class="lead">Hands-on practice in controlled, authorised labs. I am aiming for SOC analyst and VAPT intern roles.</p>
+</section>
+<section class="section tight">
+  <div class="wrap grid two">
+    <div>
+      <h2>What I practise</h2>
+      <ul class="plain">
+        <li>Network reconnaissance and footprinting</li>
