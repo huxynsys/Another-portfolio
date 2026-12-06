@@ -48,7 +48,7 @@ h3 { font-size: 1.15rem; font-weight: 600; }
 p { margin: 0 0 var(--s2); text-wrap: pretty; }
 a { color: inherit; text-underline-offset: 0.22em; text-decoration-thickness: 1px; text-decoration-color: var(--line-strong); transition: color var(--t) var(--ease), text-decoration-color var(--t) var(--ease); }
 a:hover { color: var(--accent); text-decoration-color: currentColor; }
-code { font-family: var(--mono); font-size: 0.9em; background: var(--bg-alt); padding: 0.1em 0.35em; border-radius: 3px; }
+code { font-family: var(--mono); font-size: 0.86em; background: var(--surface); border: 1px solid var(--line); padding: 0.05em 0.35em; border-radius: var(--radius); color: var(--accent); }
 pre code { background: none; padding: 0; font-size: inherit; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
 ::selection { background: var(--accent); color: var(--accent-ink); }
