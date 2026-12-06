@@ -578,3 +578,13 @@ def about():
     <h2>Design and marketing tools</h2>
     <p>Adobe Photoshop, Adobe Illustrator, Canva, Meta Ads, Meta Business Suite, MS Office.</p>
     <h2>Languages</h2>
+    <p>Urdu and Punjabi (native), English (intermediate).</p>
+    <h2>Where I am heading</h2>
+    <p>Defensive security, secure web solutions, cloud infrastructure and SaaS products.</p>
+    <p><a class="btn btn-primary" href="/contact/">Contact me</a></p>
+  </div>
+</section>
+"""
+    page("/about/", f"About {NAME} | Education & Experience",
+         "Education, experience and training of Lal Hussain: BS Cybersecurity at Superior University, web development clients and digital marketing.",
+         body, [("About", "/about/")])
