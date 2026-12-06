@@ -108,3 +108,13 @@ def header(path):
 def footer():
     return f"""</main>
 <footer class="site-footer">
+  <div class="wrap foot">
+    <div class="foot-col">
+      <p class="foot-title">{NAME}</p>
+      <p>Cybersecurity student and full-stack developer based in Lahore, Pakistan.</p>
+    </div>
+    <nav class="foot-col" aria-label="Footer">
+      <p class="foot-title">Pages</p>
+      <ul>
+        <li><a href="/projects/">Projects</a></li>
+        <li><a href="/security/">Security</a></li>
