@@ -142,3 +142,42 @@ def certifications():
     page("/certifications/", f"Certifications & Training | {NAME}",
          "Cisco Cybersecurity Fundamentals, CEH course, Deloitte Cybersecurity Job Simulation, web development and hackathons attended by Lal Hussain.",
          body, cr)
+
+
+SERVICES = [
+    ("Shopify store setup", "Theme customisation, homepage, collections, product pages, navigation, policy pages and handover.",
+     ["Mobile-first theme setup", "Product catalogue entry", "Store settings checked before launch"]),
+    ("WordPress sites", "Elementor layouts to your brand, essential plugins configured, responsive on every screen.",
+     ["Brand-matched layouts", "Plugin setup and updates", "Contact and lead forms"]),
+    ("Custom web apps", "Database-backed apps with carts, orders, listings and admin dashboards.",
+     ["PHP and MySQL, or React and Supabase", "Admin panel", "Deployed on Netlify or Vercel"]),
+    ("Website security check", "A basic review of a site you own: headers, exposed files, outdated plugins and login protection.",
+     ["Written permission required", "Plain-language report", "Fix list ordered by risk"]),
+]
+
+
+def services():
+    cr = [("Services", "/services/")]
+    cards = "".join(
+        f"""<article class="card"><h2 class="card-title">{n}</h2><p>{d}</p><ul class="checks">{''.join(f'<li>{i}</li>' for i in items)}</ul></article>"""
+        for n, d, items in SERVICES)
+    body = head_block("Services", "What I can build or check for you. Every project starts with a short call about scope and budget.", cr) + f"""
+<section class="section tight">
+  <div class="wrap grid two">{cards}</div>
+</section>
+<section class="section alt">
+  <div class="wrap narrow">
+    <h2>How a project runs</h2>
+    <ol class="steps">
+      <li><strong>Brief.</strong> You tell me what you need. I reply with questions and a scope.</li>
+      <li><strong>Build.</strong> I share progress on a preview link so you can comment early.</li>
+      <li><strong>Check.</strong> I test on phone and desktop and run the security basics.</li>
+      <li><strong>Handover.</strong> You get access, a short guide and a week of fixes.</li>
+    </ol>
+    <p><a class="btn btn-primary btn-lg" href="/contact/">Start a project</a></p>
+  </div>
+</section>
+"""
+    page("/services/", f"Web Development & Security Services | {NAME}",
+         "Shopify store setup, WordPress sites, custom web apps and basic website security checks by Lal Hussain in Lahore, Pakistan.",
+         body, cr)

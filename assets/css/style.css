@@ -222,3 +222,12 @@ th { background: var(--bg-alt); font-family: var(--mono); font-size: 0.78rem; te
 .state { font-family: var(--mono); font-size: 0.75rem; padding: 0.15rem 0.5rem; border: 1px solid var(--line); border-radius: var(--radius); white-space: nowrap; }
 .state.completed { color: var(--accent); border-color: var(--accent); }
 .state.ongoing { color: #e6c35c; border-color: #e6c35c; }
+
+/* Services */
+.card-title { margin-top: 0; font-size: 1.25rem; }
+.checks { list-style: none; padding: 0; margin: auto 0 0; }
+.checks li { padding: 0.3rem 0; font-size: 0.95rem; }
+.checks li::before { content: "[+] "; color: var(--accent); font-family: var(--mono); }
+.steps { padding-left: 1.3rem; margin-bottom: var(--s3); }
+.steps li { margin-bottom: var(--s1); color: var(--ink-soft); }
+.steps strong { color: var(--ink); }
