@@ -648,3 +648,13 @@ def contact():
          body, [("Contact", "/contact/")])
     thanks = """
 <section class="page-head wrap">
+  <h1>Message sent</h1>
+  <p class="lead">Thank you. I will reply by email, usually within two days.</p>
+  <p><a class="btn btn-primary" href="/">Back to home</a> <a class="link-arrow" href="/projects/">See projects</a></p>
+</section>
+"""
+    out = head(f"Message sent | {NAME}", "Your message was sent.", "/contact/thanks/") .replace(
+        "<title>", '<meta name="robots" content="noindex">\n<title>', 1)
+    write("/contact/thanks/", out + header("/contact/thanks/") + thanks + footer())
+
+
