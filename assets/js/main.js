@@ -18,3 +18,13 @@
   // Mobile menu
   var menuBtn = document.querySelector("[data-menu]");
   var nav = document.getElementById("nav");
+  if (menuBtn && nav) {
+    var close = function () {
+      nav.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+    };
+    menuBtn.addEventListener("click", function () {
+      var open = nav.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", String(open));
+    });
+    document.addEventListener("keydown", function (e) {
